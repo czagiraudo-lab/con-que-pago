@@ -1,731 +1,759 @@
 {
-  "actualizado": "2026-12-01T13:30:00-03:00",
-  "nota": "26 promos: nafta 15, súper 10, comida 1, carnicería 0. Los bancos todavía no publicaron diciembre: las mensuales quedan hasta el 06/12 sin confirmar. Salieron las vencidas de noviembre (MP Gulf, Nación ChangoMás lunes, Santander Shell).",
-  "promos": [
-    {
-      "id": "macro-ypf-selecta",
-      "rubro": "nafta",
-      "comercio": "YPF, Shell, Axion y Puma",
-      "banco": "macro",
-      "banco_nombre": "Macro Selecta",
-      "segmento": "selecta",
-      "medios": [
-        "macro_visa",
-        "macro_master"
-      ],
-      "pago": "MODO desde la app Macro (o desde App YPF, Shell Box, App ON o Puma Pris), con la Visa o Master Selecta",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 30,
-      "tope": 20000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "macro-ypf",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 30% los miércoles con tope $20.000 por mes, en YPF, Shell, Axion y Puma (iProfesional 02/11 e iProUP 04/11). Comparte tope con la versión común. MODO sigue listando «YPF Selecta Nivel 4 · 30%» vigente hasta el 30/04/2027 (revisado 01/12), así que es muy probable que siga en diciembre.",
-      "fuente": "https://www.iproup.com/finanzas/72893-hasta-30-off-en-nafta-y-combustible-en-noviembre-con-bancos-y-apps-adheridas",
-      "fuente_nombre": "iProUP",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "macro-ypf-general",
-      "rubro": "nafta",
-      "comercio": "YPF, Shell, Axion y Puma",
-      "banco": "macro",
-      "banco_nombre": "Macro",
-      "segmento": null,
-      "medios": [
-        "macro_visa",
-        "macro_master"
-      ],
-      "pago": "MODO desde la app Macro (o desde la app de la estación), con Visa o Mastercard",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 8000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "macro-ypf",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 20% los miércoles, tope $8.000 por mes. Si sos Selecta te corresponde la del 30%; comparten tope.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "comafi-ypf-sabado",
-      "rubro": "nafta",
-      "comercio": "YPF",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "MODO desde la app Comafi (débito o crédito)",
-      "dias": [
-        6
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-ypf",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Sigue publicada al 01/11, sin fecha de fin. Ojo: iProfesional (02/11) pone a Comafi en YPF los lunes (10% a 20%); fijate el día en la app antes de cargar. Clientes Comafi Único: tope $10.000 por semana.",
-      "fuente": "https://www.cuidaelmango.com/promociones/ypf",
-      "fuente_nombre": "Cuidá el Mango",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "comafi-shell-domingo",
-      "rubro": "nafta",
-      "comercio": "Shell",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "MODO desde la app Comafi (débito o crédito)",
-      "dias": [
-        0
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-shell",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses; las bases de noviembre todavía no salieron. Clientes Comafi Único: tope $10.000 por semana.",
-      "fuente": "https://canalc.com.ar/como-ahorrar-hasta-30-en-combustibles/",
-      "fuente_nombre": "Canal C",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "comafi-axion-lunes",
-      "rubro": "nafta",
-      "comercio": "Axion",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "MODO desde la app Comafi, con Visa o Mastercard",
-      "dias": [
-        1
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-axion",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Estaba en la página de Axion en octubre; hoy no se pudo abrir para confirmar noviembre.",
-      "fuente": "https://www.axionenergy.com/beneficios-y-promociones/",
-      "fuente_nombre": "Axion",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "comafi-puma-viernes",
-      "rubro": "nafta",
-      "comercio": "Puma",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "MODO desde la app Comafi (débito o crédito), desde Puma Pris",
-      "dias": [
-        5
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-puma",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Confirmada en la nota de noviembre de iProfesional. Clientes Comafi Único: tope $10.000 por semana.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "bbva-nafta-sabado",
-      "rubro": "nafta",
-      "comercio": "YPF, Shell, Axion y Puma",
-      "banco": "bbva",
-      "banco_nombre": "BBVA",
-      "segmento": null,
-      "medios": [
-        "bbva_visa",
-        "bbva_master"
-      ],
-      "pago": "tarjeta de crédito BBVA vinculada a MODO, desde la app de la estación (App YPF, Shell Box, App ON, Puma Pris)",
-      "dias": [
-        6
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": 8000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "bbva-nafta",
-      "confianza": "medios",
-      "nota": "Diciembre sin publicar (revisado 01/12): una nota de fin de noviembre la sigue mencionando; la dejo hasta el 06/12, confirmala en la app. Nueva en la nota de noviembre de iProfesional; no la vi todavía en la página de BBVA. Confirmalo en la app.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "bancor-master-miercoles",
-      "rubro": "nafta",
-      "comercio": "Shell",
-      "donde": "Estaciones Shell de Córdoba",
-      "banco": "bancor",
-      "banco_nombre": "Bancor",
-      "segmento": null,
-      "medios": [
-        "bancor_master"
-      ],
-      "pago": "la Mastercard de Bancor",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "bancor-nafta",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses, solo en Córdoba. Confirmalo en la app de Bancor.",
-      "fuente": "https://canalc.com.ar/como-ahorrar-hasta-30-en-combustibles/",
-      "fuente_nombre": "Canal C",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "mastercard-ypf-lunes",
-      "rubro": "nafta",
-      "comercio": "YPF",
-      "banco": "mastercard",
-      "banco_nombre": "Mastercard",
-      "segmento": null,
-      "medios": [
-        "macro_master",
-        "comafi_master",
-        "galicia_master",
-        "bancor_master",
-        "bbva_master",
-        "nacion_master",
-        "santander_master",
-        "arq_master"
-      ],
-      "pago": "la App YPF, con cualquier Mastercard",
-      "dias": [
-        1
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 35000,
-      "tope_grupo": "mastercard-ypf",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses. Compra mínima $35.000. Tope por tarjeta. Con la prepaga Arq puede no entrar: fijate en la App YPF.",
-      "fuente": "https://elochodigital.com/economia/descuentos-nafta-gasoil-octubre-2026-bancos-aplicaciones/",
-      "fuente_nombre": "Elocho Digital",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "ypf-app-nocturna",
-      "rubro": "nafta",
-      "comercio": "YPF",
-      "banco": "ypf",
-      "banco_nombre": "la App YPF",
-      "segmento": null,
-      "medios": [
-        "*"
-      ],
-      "pago": "la App YPF (cualquier medio cargado)",
-      "dias": [],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 6,
-      "tope": null,
-      "periodo": "compra",
-      "minimo": 0,
-      "tope_grupo": "ypf-nocturna",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Solo de 0 a 6 h. Con autodespacho suma 3% más. Sigue en la nota de noviembre de iProfesional.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "nacion-viernes",
-      "rubro": "nafta",
-      "comercio": "Shell",
-      "banco": "nacion",
-      "banco_nombre": "Banco Nación",
-      "segmento": null,
-      "medios": [
-        "nacion_visa",
-        "nacion_master"
-      ],
-      "pago": "MODO BNA+, con Visa o Mastercard del Nación",
-      "dias": [
-        5
-      ],
-      "desde": "2026-09-01",
-      "hasta": "2027-01-31",
-      "pct": 25,
-      "tope": 13000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "nacion-nafta",
-      "confianza": "medios",
-      "nota": "25% en Shell los viernes (20% general + 5% de Shell con tope aparte de $3.000), vigente hasta enero. Confirmalo en BNA+.",
-      "fuente": "https://semananacion.com.ar/semananacion/shell",
-      "fuente_nombre": "Semana Nación",
-      "revisada": "2026-11-24"
-    },
-    {
-      "id": "nacion-gulf-viernes",
-      "rubro": "nafta",
-      "comercio": "YPF, Axion, Puma, Gulf y Dapsa",
-      "banco": "nacion",
-      "banco_nombre": "Banco Nación",
-      "segmento": null,
-      "medios": [
-        "nacion_visa",
-        "nacion_master"
-      ],
-      "pago": "MODO BNA+, con la tarjeta de crédito Visa o Mastercard del Nación (no débito ni saldo)",
-      "dias": [
-        5
-      ],
-      "desde": "2026-08-27",
-      "hasta": "2027-01-31",
-      "pct": 20,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "nacion-nafta",
-      "confianza": "medios",
-      "nota": "Viernes 20%, tope $10.000 por mes por CUIT (se llega cargando $50.000 en los viernes del mes). Solo crédito. Activa hasta el 31/01/2027 según Calcular Sueldo (01/11). Comparte tope con la de Shell del mismo día.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16392/combustible-estos-son-los-beneficios-con-banco-nacion-en-noviembre-2026.html",
-      "fuente_nombre": "Calcular Sueldo",
-      "revisada": "2026-11-24"
-    },
-    {
-      "id": "mp-dia-miercoles",
-      "rubro": "super",
-      "comercio": "DIA",
-      "banco": "mp",
-      "banco_nombre": "Mercado Pago",
-      "segmento": null,
-      "medios": [
-        "mp_dinero"
-      ],
-      "pago": "QR de Mercado Pago en la caja, con dinero en cuenta",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": null,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "mp-dia",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles, sin tope ni mínimo, solo con dinero en cuenta (nota de La Derecha Diario sobre DIA; antes figuraba 15%). Fijate en Beneficios de la app de Mercado Pago.",
-      "fuente": "https://derechadiario.com.ar/negocios-finanzas/supermercados-dia-como-ahorrar-30-en-compras-noviembre-2026",
-      "fuente_nombre": "La Derecha Diario",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "mp-changomas-martes",
-      "rubro": "super",
-      "comercio": "ChangoMás",
-      "banco": "mp",
-      "banco_nombre": "Mercado Pago",
-      "segmento": null,
-      "medios": [
-        "mp_dinero",
-        "mp_credito"
-      ],
-      "pago": "QR de Mercado Pago en la caja",
-      "dias": [
-        2
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 15,
-      "tope": null,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "mp-changomas",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Guía de noviembre; no informa tope ni compra mínima. Fijate en Beneficios de la app de Mercado Pago.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16359/supermercados-mercado-pago-la-guia-completa-de-descuentos-y-cuotas-por-dia.html",
-      "fuente_nombre": "Calcular Sueldo",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "mp-carrefour",
-      "rubro": "super",
-      "comercio": "Carrefour",
-      "banco": "mp",
-      "banco_nombre": "Mercado Pago",
-      "segmento": null,
-      "medios": [
-        "mp_dinero",
-        "mp_credito"
-      ],
-      "pago": "QR de Mercado Pago en la caja",
-      "dias": [
-        1,
-        4
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 15,
-      "tope": null,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "mp-carrefour",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Lunes y jueves, según la guía de noviembre; no informa tope. Fijate si hay un Carrefour adherido cerca.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16359/supermercados-mercado-pago-la-guia-completa-de-descuentos-y-cuotas-por-dia.html",
-      "fuente_nombre": "Calcular Sueldo",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "modo-changomas-lunes",
-      "rubro": "super",
-      "comercio": "ChangoMás",
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        1
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2027-03-31",
-      "pct": 20,
-      "tope": 25000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "modo-changomas",
-      "confianza": "medios",
-      "nota": "MODO publica «20% en ChangoMás» para noviembre. El día (lunes) y el tope ($25.000 por mes y por banco) son de meses anteriores; puede pedir compra mínima. Confirmalo en la app. MODO la muestra vigente hasta 31/03/2027 (revisado 28/11). Banco Santa Fe la publica con MODO hasta el 30/12/2026.",
-      "fuente": "https://www.modo.com.ar/promos/changomas-noviembre26",
-      "fuente_nombre": "MODO",
-      "revisada": "2026-11-30"
-    },
-    {
-      "id": "modo-vea-viernes",
-      "rubro": "super",
-      "comercio": "Vea",
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        5
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2027-03-28",
-      "pct": 20,
-      "tope": 25000,
-      "periodo": "mes",
-      "minimo": 100000,
-      "tope_grupo": "modo-vea",
-      "confianza": "medios",
-      "nota": "MODO publica «20% en Vea» para noviembre. Día (viernes), compra mínima $100.000 y tope $25.000 por mes y por banco son de julio; confirmalo en la app. MODO la muestra vigente hasta 28/03/2027 (revisado 28/11).",
-      "fuente": "https://www.modo.com.ar/promos/vea-noviembre26",
-      "fuente_nombre": "MODO",
-      "revisada": "2026-11-28"
-    },
-    {
-      "id": "modo-dia",
-      "rubro": "super",
-      "comercio": "DIA",
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        5,
-        6
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2027-03-28",
-      "pct": 20,
-      "tope": 20000,
-      "periodo": "mes",
-      "minimo": 35000,
-      "tope_grupo": "modo-dia",
-      "confianza": "medios",
-      "nota": "Viernes y sábado 20%, tope $20.000 por mes y por banco, compra mínima $35.000 (nota de noviembre sobre DIA). Débito o crédito de bancos adheridos. MODO la muestra vigente hasta 28/03/2027 (revisado 28/11). Banco Santa Fe la publica con MODO hasta el 30/12/2026.",
-      "fuente": "https://www.modo.com.ar/promos/superdia-noviembre26",
-      "fuente_nombre": "MODO",
-      "revisada": "2026-11-30"
-    },
-    {
-      "id": "nacion-dia-finde",
-      "rubro": "super",
-      "comercio": "DIA",
-      "banco": "nacion",
-      "banco_nombre": "Banco Nación",
-      "segmento": null,
-      "medios": [
-        "nacion_visa",
-        "nacion_master"
-      ],
-      "pago": "MODO BNA+, con tarjeta del Nación",
-      "dias": [
-        5,
-        6
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-31",
-      "pct": 10,
-      "tope": 7500,
-      "periodo": "mes",
-      "minimo": 35000,
-      "tope_grupo": "nacion-dia",
-      "confianza": "medios",
-      "nota": "Viernes y sábado 10%, tope $7.500 por mes, compra mínima $35.000, hasta el 31/12 (nota de noviembre sobre DIA). No se suma con la de MODO general.",
-      "fuente": "https://derechadiario.com.ar/negocios-finanzas/supermercados-dia-como-ahorrar-30-en-compras-noviembre-2026",
-      "fuente_nombre": "La Derecha Diario",
-      "revisada": "2026-11-07"
-    },
-    {
-      "id": "bbva-gastro-black",
-      "rubro": "comida",
-      "comercio": "Restaurantes, bares, cafeterías y fast food",
-      "banco": "bbva",
-      "banco_nombre": "BBVA Black+",
-      "segmento": "black",
-      "medios": [
-        "bbva_visa"
-      ],
-      "pago": "la Visa Signature BBVA Black+",
-      "dias": [],
-      "desde": "2026-10-09",
-      "hasta": "2026-12-31",
-      "pct": 20,
-      "tope": 100000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "bbva-gastro-black",
-      "confianza": "oficial",
-      "nota": "Solo clientes Black+ Travel o Black+ All. Con la BBVA Visa común no aplica.",
-      "fuente": "https://www.bbva.com/es/ar/economia-y-finanzas/bbva-ofrece-beneficios-en-indumentaria-gastronomia-electro-y-mas-para-el-dia-de-la-madre-2026/",
-      "fuente_nombre": "BBVA",
-      "revisada": "2026-11-02"
-    },
-    {
-      "id": "axion-appon-super",
-      "rubro": "nafta",
-      "comercio": "Axion",
-      "banco": "axion",
-      "banco_nombre": "la App ON de Axion",
-      "segmento": null,
-      "medios": [
-        "*"
-      ],
-      "pago": "la App ON de Axion (cualquier medio cargado)",
-      "dias": [],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 5,
-      "tope": null,
-      "periodo": "compra",
-      "minimo": 0,
-      "tope_grupo": "axion-appon",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. 5% en nafta súper todos los días, cargando 25 litros o más. Lunes y viernes 10% en Quantium (con tope según nivel). Se suma a la promo del banco si pagás con MODO desde la app.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "galicia-masgo-domingo",
-      "rubro": "super",
-      "comercio": "Más GO",
-      "donde": "Locales Más GO adheridos",
-      "banco": "galicia",
-      "banco_nombre": "Galicia",
-      "segmento": null,
-      "medios": [
-        "galicia_visa",
-        "galicia_master"
-      ],
-      "pago": "QR desde la app Galicia, con Visa o Mastercard",
-      "dias": [
-        0
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": null,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "galicia-masgo",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre, los domingos (Calcular Sueldo 02/11). La nota no dice el tope: buscalo en el buscador de promos de Galicia.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
-      "fuente_nombre": "Calcular Sueldo",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "galicia-laanonima-finde",
-      "rubro": "super",
-      "comercio": "La Anónima",
-      "banco": "galicia",
-      "banco_nombre": "Galicia",
-      "segmento": null,
-      "medios": [
-        "galicia_visa",
-        "galicia_master"
-      ],
-      "pago": "QR desde la app Galicia, con Visa o Mastercard",
-      "dias": [
-        5,
-        6
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 20,
-      "tope": null,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "galicia-laanonima",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre, viernes y sábado (Calcular Sueldo 02/11). Sin tope informado. Fijate si hay una La Anónima cerca.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
-      "fuente_nombre": "Calcular Sueldo",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "puma-miercoles",
-      "rubro": "nafta",
-      "comercio": "Puma",
-      "banco": "puma",
-      "banco_nombre": "Puma Pris",
-      "segmento": null,
-      "medios": [
-        "*"
-      ],
-      "pago": "la app Puma Pris (cualquier medio cargado)",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": null,
-      "periodo": "compra",
-      "minimo": 0,
-      "tope_grupo": "puma-miercoles",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles en Súper, Premium e Ion Diesel, hasta 50 litros por día (iProfesional). Confirmá en Puma Pris si hace falta pagar por la app.",
-      "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
-      "fuente_nombre": "iProfesional",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "shellbox-vpower-miercoles",
-      "rubro": "nafta",
-      "comercio": "Shell",
-      "donde": "Solo V-Power",
-      "banco": "shell",
-      "banco_nombre": "Shell Box",
-      "segmento": null,
-      "medios": [
-        "*"
-      ],
-      "pago": "la app Shell Box (cualquier medio cargado)",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": 5000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "shellbox-vpower",
-      "confianza": "medios",
-      "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles solo en V-Power (no en Súper), tope $5.000 por semana (otra nota dice $4.000: fijate en Shell Box). Se puede sumar a la promo del banco si pagás con MODO desde Shell Box.",
-      "fuente": "https://derechadiario.com.ar/negocios-finanzas/promociones-en-combustibles-como-ahorrar-30-en-ypf-shell-axion-puma-en-noviembre-2026",
-      "fuente_nombre": "La Derecha Diario",
-      "revisada": "2026-12-01"
-    },
-    {
-      "id": "modo-carrefour-miercoles",
-      "rubro": "super",
-      "comercio": "Carrefour",
-      "donde": "Hiper, Market y Express",
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        3
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-06",
-      "pct": 10,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 20000,
-      "tope_grupo": "modo-carrefour",
-      "confianza": "medios",
-      "nota": "Miércoles 10%, tope $10.000 por banco y por mes, compra mínima $20.000 (El Cronista, fin de noviembre). Diciembre sin confirmar: fijate en la app.",
-      "fuente": "https://www.cronista.com/informacion-gral/ultimos-dias-de-descuentos-en-supermercados-super-por-super-en-cuales-se-puede-comprar-hasta-25-mas-barato/",
-      "fuente_nombre": "El Cronista",
-      "revisada": "2026-12-01"
-    }
-  ]
+ "actualizado": "2026-12-02T08:30:00-03:00",
+ "nota": "27 promos: nafta 16, súper 10, comida 1, carnicería 0. Diciembre: Macro YPF miércoles pasa a 20% tope $10.000 (hasta 31/03/2027), Nación viernes 20% confirmado, Nación DIA sube a 20%, nueva Santander YPF jueves. Lo que no se confirmó para diciembre queda hasta el 06/12.",
+ "promos": [
+  {
+   "id": "macro-ypf-selecta",
+   "rubro": "nafta",
+   "comercio": "YPF, Shell, Axion y Puma",
+   "banco": "macro",
+   "banco_nombre": "Macro Selecta",
+   "segmento": "selecta",
+   "medios": [
+    "macro_visa",
+    "macro_master"
+   ],
+   "pago": "MODO desde la app Macro (o desde App YPF, Shell Box, App ON o Puma Pris), con la Visa o Master Selecta",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 30,
+   "tope": 20000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "macro-ypf",
+   "confianza": "medios",
+   "nota": "Diciembre: Macro todavía no publicó la Selecta (revisado 02/12); la guía de diciembre solo trae la común (20%, tope $10.000). Noviembre: 30% los miércoles, tope $20.000 por mes. MODO sigue listando «YPF Selecta Nivel 4 – 30%» hasta el 30/04/2027. La dejo hasta el 06/12; confirmala en la app. Comparte tope con la común.",
+   "fuente": "https://www.iproup.com/finanzas/72893-hasta-30-off-en-nafta-y-combustible-en-noviembre-con-bancos-y-apps-adheridas",
+   "fuente_nombre": "iProUP",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "macro-ypf-general",
+   "rubro": "nafta",
+   "comercio": "YPF, Shell, Axion y Puma",
+   "banco": "macro",
+   "banco_nombre": "Macro",
+   "segmento": null,
+   "medios": [
+    "macro_visa",
+    "macro_master"
+   ],
+   "pago": "MODO desde la app Macro (o desde la app de la estación), con Visa o Mastercard",
+   "dias": [
+    3
+   ],
+   "desde": "2026-12-01",
+   "hasta": "2027-03-31",
+   "pct": 20,
+   "tope": 10000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "macro-ypf",
+   "confianza": "medios",
+   "nota": "Diciembre: 20% los miércoles en YPF con Visa crédito (QR desde la app Macro o MODO), tope $10.000, vigente hasta el 31/03/2027 según Sitio Andino (01/12). No aclara si el tope es por mes ni si vale en Shell/Axion/Puma: confirmalo en la app. Comparte tope con la Selecta.",
+   "fuente": "https://www.sitioandino.com.ar/economia/guia-los-descuentos-bancarios-diciembre-2026-supermercados-combustibles-y-farmacias-n5734792",
+   "fuente_nombre": "Sitio Andino (01/12)",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "comafi-ypf-sabado",
+   "rubro": "nafta",
+   "comercio": "YPF",
+   "banco": "comafi",
+   "banco_nombre": "Comafi",
+   "segmento": null,
+   "medios": [
+    "comafi_visa",
+    "comafi_master"
+   ],
+   "pago": "MODO desde la app Comafi (débito o crédito)",
+   "dias": [
+    6
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": 6000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "comafi-ypf",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Sigue publicada al 01/11, sin fecha de fin. Ojo: iProfesional (02/11) pone a Comafi en YPF los lunes (10% a 20%); fijate el día en la app antes de cargar. Clientes Comafi Único: tope $10.000 por semana.",
+   "fuente": "https://www.cuidaelmango.com/promociones/ypf",
+   "fuente_nombre": "Cuidá el Mango",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "comafi-shell-domingo",
+   "rubro": "nafta",
+   "comercio": "Shell",
+   "banco": "comafi",
+   "banco_nombre": "Comafi",
+   "segmento": null,
+   "medios": [
+    "comafi_visa",
+    "comafi_master"
+   ],
+   "pago": "MODO desde la app Comafi (débito o crédito)",
+   "dias": [
+    0
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": 6000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "comafi-shell",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses; las bases de noviembre todavía no salieron. Clientes Comafi Único: tope $10.000 por semana.",
+   "fuente": "https://canalc.com.ar/como-ahorrar-hasta-30-en-combustibles/",
+   "fuente_nombre": "Canal C",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "comafi-axion-lunes",
+   "rubro": "nafta",
+   "comercio": "Axion",
+   "banco": "comafi",
+   "banco_nombre": "Comafi",
+   "segmento": null,
+   "medios": [
+    "comafi_visa",
+    "comafi_master"
+   ],
+   "pago": "MODO desde la app Comafi, con Visa o Mastercard",
+   "dias": [
+    1
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": 6000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "comafi-axion",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Estaba en la página de Axion en octubre; hoy no se pudo abrir para confirmar noviembre.",
+   "fuente": "https://www.axionenergy.com/beneficios-y-promociones/",
+   "fuente_nombre": "Axion",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "comafi-puma-viernes",
+   "rubro": "nafta",
+   "comercio": "Puma",
+   "banco": "comafi",
+   "banco_nombre": "Comafi",
+   "segmento": null,
+   "medios": [
+    "comafi_visa",
+    "comafi_master"
+   ],
+   "pago": "MODO desde la app Comafi (débito o crédito), desde Puma Pris",
+   "dias": [
+    5
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": 6000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "comafi-puma",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Confirmada en la nota de noviembre de iProfesional. Clientes Comafi Único: tope $10.000 por semana.",
+   "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
+   "fuente_nombre": "iProfesional",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "bbva-nafta-sabado",
+   "rubro": "nafta",
+   "comercio": "YPF, Shell, Axion y Puma",
+   "banco": "bbva",
+   "banco_nombre": "BBVA",
+   "segmento": null,
+   "medios": [
+    "bbva_visa",
+    "bbva_master"
+   ],
+   "pago": "tarjeta de crédito BBVA vinculada a MODO, desde la app de la estación (App YPF, Shell Box, App ON, Puma Pris)",
+   "dias": [
+    6
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": 8000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "bbva-nafta",
+   "confianza": "medios",
+   "nota": "Diciembre sin publicar (revisado 01/12): una nota de fin de noviembre la sigue mencionando; la dejo hasta el 06/12, confirmala en la app. Nueva en la nota de noviembre de iProfesional; no la vi todavía en la página de BBVA. Confirmalo en la app.",
+   "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
+   "fuente_nombre": "iProfesional",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "bancor-master-miercoles",
+   "rubro": "nafta",
+   "comercio": "Shell",
+   "donde": "Estaciones Shell de Córdoba",
+   "banco": "bancor",
+   "banco_nombre": "Bancor",
+   "segmento": null,
+   "medios": [
+    "bancor_master"
+   ],
+   "pago": "la Mastercard de Bancor",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": 10000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "bancor-nafta",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses, solo en Córdoba. Confirmalo en la app de Bancor.",
+   "fuente": "https://canalc.com.ar/como-ahorrar-hasta-30-en-combustibles/",
+   "fuente_nombre": "Canal C",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "mastercard-ypf-lunes",
+   "rubro": "nafta",
+   "comercio": "YPF",
+   "banco": "mastercard",
+   "banco_nombre": "Mastercard",
+   "segmento": null,
+   "medios": [
+    "macro_master",
+    "comafi_master",
+    "galicia_master",
+    "bancor_master",
+    "bbva_master",
+    "nacion_master",
+    "santander_master",
+    "arq_master"
+   ],
+   "pago": "la App YPF, con cualquier Mastercard",
+   "dias": [
+    1
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": 6000,
+   "periodo": "semana",
+   "minimo": 35000,
+   "tope_grupo": "mastercard-ypf",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Se repite todos los meses. Compra mínima $35.000. Tope por tarjeta. Con la prepaga Arq puede no entrar: fijate en la App YPF.",
+   "fuente": "https://elochodigital.com/economia/descuentos-nafta-gasoil-octubre-2026-bancos-aplicaciones/",
+   "fuente_nombre": "Elocho Digital",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "ypf-app-nocturna",
+   "rubro": "nafta",
+   "comercio": "YPF",
+   "banco": "ypf",
+   "banco_nombre": "la App YPF",
+   "segmento": null,
+   "medios": [
+    "*"
+   ],
+   "pago": "la App YPF (cualquier medio cargado)",
+   "dias": [],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 6,
+   "tope": null,
+   "periodo": "compra",
+   "minimo": 0,
+   "tope_grupo": "ypf-nocturna",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Solo de 0 a 6 h. Con autodespacho suma 3% más. Sigue en la nota de noviembre de iProfesional.",
+   "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
+   "fuente_nombre": "iProfesional",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "nacion-viernes",
+   "rubro": "nafta",
+   "comercio": "Shell",
+   "banco": "nacion",
+   "banco_nombre": "Banco Nación",
+   "segmento": null,
+   "medios": [
+    "nacion_visa",
+    "nacion_master"
+   ],
+   "pago": "MODO BNA+, con Visa o Mastercard del Nación",
+   "dias": [
+    5
+   ],
+   "desde": "2026-09-01",
+   "hasta": "2027-01-31",
+   "pct": 25,
+   "tope": 13000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "nacion-nafta",
+   "confianza": "medios",
+   "nota": "25% en Shell los viernes (20% general + 5% de Shell, tope aparte $3.000). El 20% general sigue en diciembre (Calcular Sueldo 01/12); el 5% extra de Shell no figura en las notas de diciembre: confirmalo en BNA+.",
+   "fuente": "https://semananacion.com.ar/semananacion/shell",
+   "fuente_nombre": "Semana Nación",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "nacion-gulf-viernes",
+   "rubro": "nafta",
+   "comercio": "YPF, Axion, Puma, Gulf y Dapsa",
+   "banco": "nacion",
+   "banco_nombre": "Banco Nación",
+   "segmento": null,
+   "medios": [
+    "nacion_visa",
+    "nacion_master"
+   ],
+   "pago": "MODO BNA+, con la tarjeta de crédito Visa o Mastercard del Nación (no débito ni saldo)",
+   "dias": [
+    5
+   ],
+   "desde": "2026-08-27",
+   "hasta": "2027-01-31",
+   "pct": 20,
+   "tope": 10000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "nacion-nafta",
+   "confianza": "medios",
+   "nota": "Diciembre confirmado: viernes 20%, tope $10.000 por mes por CUIT (se llega con $50.000 en los viernes del mes), en YPF, Shell, Axion, Puma, Gulf y Dapsa. Solo crédito con MODO BNA+, hasta el 31/01/2027. Comparte tope con la de Shell.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16782/combustible-descuentos-con-banco-nacion-en-diciembre-2026.html",
+   "fuente_nombre": "Calcular Sueldo (01/12)",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "mp-dia-miercoles",
+   "rubro": "super",
+   "comercio": "DIA",
+   "banco": "mp",
+   "banco_nombre": "Mercado Pago",
+   "segmento": null,
+   "medios": [
+    "mp_dinero"
+   ],
+   "pago": "QR de Mercado Pago en la caja, con dinero en cuenta",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": null,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "mp-dia",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles, sin tope ni mínimo, solo con dinero en cuenta (nota de La Derecha Diario sobre DIA; antes figuraba 15%). Fijate en Beneficios de la app de Mercado Pago.",
+   "fuente": "https://derechadiario.com.ar/negocios-finanzas/supermercados-dia-como-ahorrar-30-en-compras-noviembre-2026",
+   "fuente_nombre": "La Derecha Diario",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "mp-changomas-martes",
+   "rubro": "super",
+   "comercio": "ChangoMás",
+   "banco": "mp",
+   "banco_nombre": "Mercado Pago",
+   "segmento": null,
+   "medios": [
+    "mp_dinero",
+    "mp_credito"
+   ],
+   "pago": "QR de Mercado Pago en la caja",
+   "dias": [
+    2
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 15,
+   "tope": null,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "mp-changomas",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Guía de noviembre; no informa tope ni compra mínima. Fijate en Beneficios de la app de Mercado Pago.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16359/supermercados-mercado-pago-la-guia-completa-de-descuentos-y-cuotas-por-dia.html",
+   "fuente_nombre": "Calcular Sueldo",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "mp-carrefour",
+   "rubro": "super",
+   "comercio": "Carrefour",
+   "banco": "mp",
+   "banco_nombre": "Mercado Pago",
+   "segmento": null,
+   "medios": [
+    "mp_dinero",
+    "mp_credito"
+   ],
+   "pago": "QR de Mercado Pago en la caja",
+   "dias": [
+    1,
+    4
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 15,
+   "tope": null,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "mp-carrefour",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Lunes y jueves, según la guía de noviembre; no informa tope. Fijate si hay un Carrefour adherido cerca.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16359/supermercados-mercado-pago-la-guia-completa-de-descuentos-y-cuotas-por-dia.html",
+   "fuente_nombre": "Calcular Sueldo",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "modo-changomas-lunes",
+   "rubro": "super",
+   "comercio": "ChangoMás",
+   "banco": "modo",
+   "banco_nombre": "MODO",
+   "segmento": null,
+   "medios": [
+    "modo"
+   ],
+   "pago": "MODO desde la app de tu banco (bancos adheridos)",
+   "dias": [
+    1
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2027-03-31",
+   "pct": 20,
+   "tope": 25000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "modo-changomas",
+   "confianza": "medios",
+   "nota": "MODO publica «20% en ChangoMás» para noviembre. El día (lunes) y el tope ($25.000 por mes y por banco) son de meses anteriores; puede pedir compra mínima. Confirmalo en la app. MODO la muestra vigente hasta 31/03/2027 (revisado 28/11). Banco Santa Fe la publica con MODO hasta el 30/12/2026. Diciembre: Macro, Santander y Nación la siguen mostrando (20%, tope $25.000; Macro hasta el 31/12) según Sitio Andino 01/12.",
+   "fuente": "https://www.modo.com.ar/promos/changomas-noviembre26",
+   "fuente_nombre": "MODO",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "modo-vea-viernes",
+   "rubro": "super",
+   "comercio": "Vea",
+   "banco": "modo",
+   "banco_nombre": "MODO",
+   "segmento": null,
+   "medios": [
+    "modo"
+   ],
+   "pago": "MODO desde la app de tu banco (bancos adheridos)",
+   "dias": [
+    5
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2027-03-28",
+   "pct": 20,
+   "tope": 25000,
+   "periodo": "mes",
+   "minimo": 100000,
+   "tope_grupo": "modo-vea",
+   "confianza": "medios",
+   "nota": "MODO publica «20% en Vea» para noviembre. Día (viernes), compra mínima $100.000 y tope $25.000 por mes y por banco son de julio; confirmalo en la app. MODO la muestra vigente hasta 28/03/2027 (revisado 28/11). Diciembre: Macro, Santander y Nación la siguen mostrando (20%, tope $25.000; Macro hasta el 31/12) según Sitio Andino 01/12.",
+   "fuente": "https://www.modo.com.ar/promos/vea-noviembre26",
+   "fuente_nombre": "MODO",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "modo-dia",
+   "rubro": "super",
+   "comercio": "DIA",
+   "banco": "modo",
+   "banco_nombre": "MODO",
+   "segmento": null,
+   "medios": [
+    "modo"
+   ],
+   "pago": "MODO desde la app de tu banco (bancos adheridos)",
+   "dias": [
+    5,
+    6
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2027-03-28",
+   "pct": 20,
+   "tope": 20000,
+   "periodo": "mes",
+   "minimo": 35000,
+   "tope_grupo": "modo-dia",
+   "confianza": "medios",
+   "nota": "Viernes y sábado 20%, tope $20.000 por mes y por banco, compra mínima $35.000 (nota de noviembre sobre DIA). Débito o crédito de bancos adheridos. MODO la muestra vigente hasta 28/03/2027 (revisado 28/11). Banco Santa Fe la publica con MODO hasta el 30/12/2026.",
+   "fuente": "https://www.modo.com.ar/promos/superdia-noviembre26",
+   "fuente_nombre": "MODO",
+   "revisada": "2026-11-30"
+  },
+  {
+   "id": "nacion-dia-finde",
+   "rubro": "super",
+   "comercio": "DIA",
+   "banco": "nacion",
+   "banco_nombre": "Banco Nación",
+   "segmento": null,
+   "medios": [
+    "nacion_visa",
+    "nacion_master"
+   ],
+   "pago": "MODO BNA+ con QR, con crédito Visa/Mastercard o Mastercard Débito del Nación",
+   "dias": [
+    5,
+    6
+   ],
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "pct": 20,
+   "tope": 20000,
+   "periodo": "mes",
+   "minimo": 35000,
+   "tope_grupo": "nacion-dia",
+   "confianza": "medios",
+   "nota": "Diciembre: 20% viernes y sábados en DIA (local y online), tope $20.000 por mes, compra mínima $35.000, hasta el 31/12. La nota es confusa con el sábado: confirmalo en BNA+.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+   "fuente_nombre": "Calcular Sueldo (01/12)",
+   "revisada": "2026-12-02"
+  },
+  {
+   "id": "bbva-gastro-black",
+   "rubro": "comida",
+   "comercio": "Restaurantes, bares, cafeterías y fast food",
+   "banco": "bbva",
+   "banco_nombre": "BBVA Black+",
+   "segmento": "black",
+   "medios": [
+    "bbva_visa"
+   ],
+   "pago": "la Visa Signature BBVA Black+",
+   "dias": [],
+   "desde": "2026-10-09",
+   "hasta": "2026-12-31",
+   "pct": 20,
+   "tope": 100000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "bbva-gastro-black",
+   "confianza": "oficial",
+   "nota": "Solo clientes Black+ Travel o Black+ All. Con la BBVA Visa común no aplica.",
+   "fuente": "https://www.bbva.com/es/ar/economia-y-finanzas/bbva-ofrece-beneficios-en-indumentaria-gastronomia-electro-y-mas-para-el-dia-de-la-madre-2026/",
+   "fuente_nombre": "BBVA",
+   "revisada": "2026-11-02"
+  },
+  {
+   "id": "axion-appon-super",
+   "rubro": "nafta",
+   "comercio": "Axion",
+   "banco": "axion",
+   "banco_nombre": "la App ON de Axion",
+   "segmento": null,
+   "medios": [
+    "*"
+   ],
+   "pago": "la App ON de Axion (cualquier medio cargado)",
+   "dias": [],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 5,
+   "tope": null,
+   "periodo": "compra",
+   "minimo": 0,
+   "tope_grupo": "axion-appon",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. 5% en nafta súper todos los días, cargando 25 litros o más. Lunes y viernes 10% en Quantium (con tope según nivel). Se suma a la promo del banco si pagás con MODO desde la app.",
+   "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
+   "fuente_nombre": "iProfesional",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "galicia-masgo-domingo",
+   "rubro": "super",
+   "comercio": "Más GO",
+   "donde": "Locales Más GO adheridos",
+   "banco": "galicia",
+   "banco_nombre": "Galicia",
+   "segmento": null,
+   "medios": [
+    "galicia_visa",
+    "galicia_master"
+   ],
+   "pago": "QR desde la app Galicia, con Visa o Mastercard",
+   "dias": [
+    0
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": null,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "galicia-masgo",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre, los domingos (Calcular Sueldo 02/11). La nota no dice el tope: buscalo en el buscador de promos de Galicia.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
+   "fuente_nombre": "Calcular Sueldo",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "galicia-laanonima-finde",
+   "rubro": "super",
+   "comercio": "La Anónima",
+   "banco": "galicia",
+   "banco_nombre": "Galicia",
+   "segmento": null,
+   "medios": [
+    "galicia_visa",
+    "galicia_master"
+   ],
+   "pago": "QR desde la app Galicia, con Visa o Mastercard",
+   "dias": [
+    5,
+    6
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 20,
+   "tope": null,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "galicia-laanonima",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre, viernes y sábado (Calcular Sueldo 02/11). Sin tope informado. Fijate si hay una La Anónima cerca.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
+   "fuente_nombre": "Calcular Sueldo",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "puma-miercoles",
+   "rubro": "nafta",
+   "comercio": "Puma",
+   "banco": "puma",
+   "banco_nombre": "Puma Pris",
+   "segmento": null,
+   "medios": [
+    "*"
+   ],
+   "pago": "la app Puma Pris (cualquier medio cargado)",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": null,
+   "periodo": "compra",
+   "minimo": 0,
+   "tope_grupo": "puma-miercoles",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles en Súper, Premium e Ion Diesel, hasta 50 litros por día (iProfesional). Confirmá en Puma Pris si hace falta pagar por la app.",
+   "fuente": "https://www.iprofesional.com/energia/468036-ahorros-en-nafta-noviembre-llega-con-descuentas-de-hasta-el-30",
+   "fuente_nombre": "iProfesional",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "shellbox-vpower-miercoles",
+   "rubro": "nafta",
+   "comercio": "Shell",
+   "donde": "Solo V-Power",
+   "banco": "shell",
+   "banco_nombre": "Shell Box",
+   "segmento": null,
+   "medios": [
+    "*"
+   ],
+   "pago": "la app Shell Box (cualquier medio cargado)",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": 5000,
+   "periodo": "semana",
+   "minimo": 0,
+   "tope_grupo": "shellbox-vpower",
+   "confianza": "medios",
+   "nota": "Diciembre todavía sin publicar (revisado 01/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. Noviembre: 10% los miércoles solo en V-Power (no en Súper), tope $5.000 por semana (otra nota dice $4.000: fijate en Shell Box). Se puede sumar a la promo del banco si pagás con MODO desde Shell Box.",
+   "fuente": "https://derechadiario.com.ar/negocios-finanzas/promociones-en-combustibles-como-ahorrar-30-en-ypf-shell-axion-puma-en-noviembre-2026",
+   "fuente_nombre": "La Derecha Diario",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "modo-carrefour-miercoles",
+   "rubro": "super",
+   "comercio": "Carrefour",
+   "donde": "Hiper, Market y Express",
+   "banco": "modo",
+   "banco_nombre": "MODO",
+   "segmento": null,
+   "medios": [
+    "modo"
+   ],
+   "pago": "MODO desde la app de tu banco (bancos adheridos)",
+   "dias": [
+    3
+   ],
+   "desde": "2026-11-01",
+   "hasta": "2026-12-06",
+   "pct": 10,
+   "tope": 10000,
+   "periodo": "mes",
+   "minimo": 20000,
+   "tope_grupo": "modo-carrefour",
+   "confianza": "medios",
+   "nota": "Miércoles 10%, tope $10.000 por banco y por mes, compra mínima $20.000 (El Cronista, fin de noviembre). Diciembre sin confirmar: fijate en la app.",
+   "fuente": "https://www.cronista.com/informacion-gral/ultimos-dias-de-descuentos-en-supermercados-super-por-super-en-cuales-se-puede-comprar-hasta-25-mas-barato/",
+   "fuente_nombre": "El Cronista",
+   "revisada": "2026-12-01"
+  },
+  {
+   "id": "santander-ypf-jueves",
+   "rubro": "nafta",
+   "comercio": "YPF",
+   "donde": "Desde la App YPF",
+   "banco": "santander",
+   "banco_nombre": "Santander",
+   "segmento": null,
+   "medios": [
+    "santander_visa"
+   ],
+   "pago": "la App YPF con Visa crédito o débito Santander (hay que estar suscripto a Sorpresa Santander)",
+   "dias": [
+    4
+   ],
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "pct": 15,
+   "tope": 20000,
+   "periodo": "mes",
+   "minimo": 0,
+   "tope_grupo": "santander-ypf",
+   "confianza": "medios",
+   "nota": "Jueves 15% en YPF, reintegro máximo $20.000 (la nota no dice si es por mes). Solo con la suscripción Sorpresa Santander. Fuente: guía de diciembre de Sitio Andino.",
+   "fuente": "https://www.sitioandino.com.ar/economia/guia-los-descuentos-bancarios-diciembre-2026-supermercados-combustibles-y-farmacias-n5734792",
+   "fuente_nombre": "Sitio Andino (01/12)",
+   "revisada": "2026-12-02"
+  }
+ ]
 }
