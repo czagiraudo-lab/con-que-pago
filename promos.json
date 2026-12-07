@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-04T09:00:00-03:00",
- "nota": "34 promos: nafta 21, súper 11, comida 2, carnicería 0. Diciembre confirmado para Comafi, Macro, Mastercard y las apps YPF/Shell/Axion/Puma (hasta el 31/12). Nuevas: Galicia en Axion (viernes) y Puma (lunes), YPF Infinia los miércoles, MP en Gulf, MODO en La Anónima y Ruta Gourmet del Nación. Sale BBVA común en nafta (no figura en diciembre).",
+ "actualizado": "2026-12-07T09:00:00-03:00",
+ "nota": "29 promos: nafta 20, súper 7, comida 2, carnicería 0. Salen las que no se confirmaron para diciembre: Bancor en Shell, Mercado Pago en ChangoMás, Galicia en Más GO y La Anónima, y MODO en Carrefour (miércoles).",
  "promos": [
   {
    "id": "macro-ypf-selecta",
@@ -168,34 +168,6 @@
    "nota": "Diciembre confirmado (iProfesional 02/12): 20% en Puma los viernes, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
    "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
    "fuente_nombre": "iProfesional (02/12)",
-   "revisada": "2026-12-04"
-  },
-  {
-   "id": "bancor-master-miercoles",
-   "rubro": "nafta",
-   "comercio": "Shell",
-   "donde": "Estaciones Shell de Córdoba",
-   "banco": "bancor",
-   "banco_nombre": "Bancor",
-   "segmento": null,
-   "medios": [
-    "bancor_master"
-   ],
-   "pago": "la Mastercard de Bancor",
-   "dias": [
-    3
-   ],
-   "desde": "2026-11-01",
-   "hasta": "2026-12-06",
-   "pct": 10,
-   "tope": 10000,
-   "periodo": "mes",
-   "minimo": 0,
-   "tope_grupo": "bancor-nafta",
-   "confianza": "medios",
-   "nota": "Ninguna guía nacional de diciembre menciona a Bancor (revisado 04/12). La dejo hasta el 06/12; confirmala en la app de Bancor.",
-   "fuente": "https://canalc.com.ar/como-ahorrar-hasta-30-en-combustibles/",
-   "fuente_nombre": "Canal C",
    "revisada": "2026-12-04"
   },
   {
@@ -370,34 +342,6 @@
    "revisada": "2026-12-04"
   },
   {
-   "id": "mp-changomas-martes",
-   "rubro": "super",
-   "comercio": "ChangoMás",
-   "banco": "mp",
-   "banco_nombre": "Mercado Pago",
-   "segmento": null,
-   "medios": [
-    "mp_dinero",
-    "mp_credito"
-   ],
-   "pago": "QR de Mercado Pago en la caja",
-   "dias": [
-    2
-   ],
-   "desde": "2026-11-01",
-   "hasta": "2026-12-06",
-   "pct": 15,
-   "tope": null,
-   "periodo": "mes",
-   "minimo": 0,
-   "tope_grupo": "mp-changomas",
-   "confianza": "medios",
-   "nota": "Diciembre todavía sin publicar (revisado 04/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. La dejo hasta el 06/12; confirmala en la app.",
-   "fuente": "https://calcularsueldo.com.ar/finanzas/16359/supermercados-mercado-pago-la-guia-completa-de-descuentos-y-cuotas-por-dia.html",
-   "fuente_nombre": "Calcular Sueldo",
-   "revisada": "2026-12-04"
-  },
-  {
    "id": "mp-carrefour",
    "rubro": "super",
    "comercio": "Carrefour",
@@ -559,7 +503,7 @@
    "nota": "Solo clientes Black+ Travel o Black+ All. Con la BBVA Visa común no aplica.",
    "fuente": "https://www.bbva.com/es/ar/economia-y-finanzas/bbva-ofrece-beneficios-en-indumentaria-gastronomia-electro-y-mas-para-el-dia-de-la-madre-2026/",
    "fuente_nombre": "BBVA",
-   "revisada": "2026-11-02"
+   "revisada": "2026-12-07"
   },
   {
    "id": "axion-appon-super",
@@ -584,64 +528,6 @@
    "nota": "Diciembre confirmado: 5% en nafta súper todos los días cargando 25 litros o más desde App ON. Lunes y viernes 10% en Quantium (tope $7.000 a $14.000 por mes según nivel).",
    "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
    "fuente_nombre": "iProfesional (02/12)",
-   "revisada": "2026-12-04"
-  },
-  {
-   "id": "galicia-masgo-domingo",
-   "rubro": "super",
-   "comercio": "Más GO",
-   "donde": "Locales Más GO adheridos",
-   "banco": "galicia",
-   "banco_nombre": "Galicia",
-   "segmento": null,
-   "medios": [
-    "galicia_visa",
-    "galicia_master"
-   ],
-   "pago": "QR desde la app Galicia, con Visa o Mastercard",
-   "dias": [
-    0
-   ],
-   "desde": "2026-11-01",
-   "hasta": "2026-12-06",
-   "pct": 20,
-   "tope": null,
-   "periodo": "mes",
-   "minimo": 0,
-   "tope_grupo": "galicia-masgo",
-   "confianza": "medios",
-   "nota": "Diciembre todavía sin publicar (revisado 04/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. La dejo hasta el 06/12; confirmala en la app.",
-   "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
-   "fuente_nombre": "Calcular Sueldo",
-   "revisada": "2026-12-04"
-  },
-  {
-   "id": "galicia-laanonima-finde",
-   "rubro": "super",
-   "comercio": "La Anónima",
-   "banco": "galicia",
-   "banco_nombre": "Galicia",
-   "segmento": null,
-   "medios": [
-    "galicia_visa",
-    "galicia_master"
-   ],
-   "pago": "QR desde la app Galicia, con Visa o Mastercard",
-   "dias": [
-    5,
-    6
-   ],
-   "desde": "2026-11-01",
-   "hasta": "2026-12-06",
-   "pct": 20,
-   "tope": null,
-   "periodo": "mes",
-   "minimo": 0,
-   "tope_grupo": "galicia-laanonima",
-   "confianza": "medios",
-   "nota": "Diciembre todavía sin publicar (revisado 04/12): se repite todos los meses, la dejo hasta el 06/12; confirmala en la app. La dejo hasta el 06/12; confirmala en la app.",
-   "fuente": "https://calcularsueldo.com.ar/finanzas/16396/descuentos-supermercados-galicia-noviembre-2026.html",
-   "fuente_nombre": "Calcular Sueldo",
    "revisada": "2026-12-04"
   },
   {
@@ -697,34 +583,6 @@
    "nota": "Diciembre confirmado: 10% los miércoles solo en V-Power desde Shell Box. Tope $4.000 a $5.000 por semana según la fuente.",
    "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
    "fuente_nombre": "iProfesional (02/12)",
-   "revisada": "2026-12-04"
-  },
-  {
-   "id": "modo-carrefour-miercoles",
-   "rubro": "super",
-   "comercio": "Carrefour",
-   "donde": "Hiper, Market y Express",
-   "banco": "modo",
-   "banco_nombre": "MODO",
-   "segmento": null,
-   "medios": [
-    "modo"
-   ],
-   "pago": "MODO desde la app de tu banco (bancos adheridos)",
-   "dias": [
-    3
-   ],
-   "desde": "2026-11-01",
-   "hasta": "2026-12-06",
-   "pct": 10,
-   "tope": 10000,
-   "periodo": "mes",
-   "minimo": 20000,
-   "tope_grupo": "modo-carrefour",
-   "confianza": "medios",
-   "nota": "Miércoles 10%, tope $10.000 por banco y por mes, compra mínima $20.000 (El Cronista, fin de noviembre). La dejo hasta el 06/12; confirmala en la app.",
-   "fuente": "https://www.cronista.com/informacion-gral/ultimos-dias-de-descuentos-en-supermercados-super-por-super-en-cuales-se-puede-comprar-hasta-25-mas-barato/",
-   "fuente_nombre": "El Cronista",
    "revisada": "2026-12-04"
   },
   {
