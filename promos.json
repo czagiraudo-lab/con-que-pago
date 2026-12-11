@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T08:00:00-03:00",
-  "nota": "29 promos: nafta 20, súper 7, comida 2, carnicería 0. Revisado el jueves 10/12: sin novedades. Hoy es el último día de Galicia Mastercard 10% en nafta (solo el 10/12); también Santander 15% en YPF y Mercado Pago 10% en Gulf.",
+  "actualizado": "2026-12-11T08:00:00-03:00",
+  "nota": "28 promos: nafta 19, súper 7, comida 2, carnicería 0. Revisado el viernes 11/12: sin novedades; se sacó Galicia Mastercard del día 10 (ya pasó). Hoy viernes: Nación 20% en nafta, Comafi 20% en Puma, Galicia 15% en Axion.",
   "promos": [
     {
       "id": "macro-ypf-selecta",
@@ -283,35 +283,6 @@
       "nota": "Diciembre confirmado: viernes 20%, tope $10.000 por mes por CUIT (se llega con $50.000 en los viernes del mes), en YPF, Shell, Axion, Puma, Gulf y Dapsa. Solo crédito con MODO BNA+, hasta el 31/01/2027. Comparte tope con la de Shell.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16782/combustible-descuentos-con-banco-nacion-en-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (01/12)",
-      "revisada": "2026-12-03"
-    },
-    {
-      "id": "galicia-nafta-dia10",
-      "rubro": "nafta",
-      "comercio": "YPF, Shell, Axion y Puma",
-      "donde": null,
-      "banco": "galicia",
-      "banco_nombre": "Galicia",
-      "segmento": null,
-      "medios": [
-        "galicia_master"
-      ],
-      "pago": "la Mastercard Galicia, con QR de MODO desde la App Galicia o con NFC (Apple Pay, Google Pay, App Galicia)",
-      "dias": [],
-      "fechas": [
-        "2026-12-10"
-      ],
-      "desde": "2026-12-10",
-      "hasta": "2026-12-10",
-      "pct": 10,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "galicia-nafta",
-      "confianza": "medios",
-      "nota": "Solo el día 10 de cada mes (en diciembre, jueves 10/12). 10% con tope $10.000 por mes; Éminent 15% tope $15.000; con sueldo en Galicia suma 10% más (tope $5.000). Solo Mastercard. Confirmalo en la app Galicia.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16784/combustible-banco-galicia-diciembre-2026.html",
-      "fuente_nombre": "Calcular Sueldo (02/12)",
       "revisada": "2026-12-03"
     },
     {
