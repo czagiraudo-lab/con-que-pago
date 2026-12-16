@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-15T08:00:00-03:00",
-  "nota": "28 promos: nafta 19, súper 7, comida 2, carnicería 0. Revisado el martes 15/12: sin novedades para tus medios (lo nuevo de diciembre es BBVA Black, Patagonia, Brubank y Credicoop). Hoy martes: Mercado Pago 10% en Gulf, Santander 15% en Puma.",
+  "actualizado": "2026-12-16T08:00:00-03:00",
+  "nota": "28 promos: nafta 19, súper 7, comida 2, carnicería 0. Revisado el miércoles 16/12: sin cambios. Hoy miércoles: Macro Selecta 30% en YPF/Shell/Axion/Puma con MODO, Puma Pris 10%, Shell Box V-Power 10% y MP 10% en DIA.",
   "promos": [
     {
       "id": "macro-ypf-selecta",
@@ -28,7 +28,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 30% los miércoles con la Selecta vía MODO. Tope $20.000 por mes (en YPF hasta $90.000 para Selecta Nivel 4: fijate tu nivel en la app). Comparte tope con la común.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "macro-ypf-general",
@@ -56,7 +56,7 @@
       "nota": "Diciembre: 20% los miércoles con tarjeta de crédito Macro vía MODO (iProfesional 02/12). Tope $10.000 por mes en YPF según Sitio Andino; en Puma iProfesional dice $8.000. Comparte tope con la Selecta.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "comafi-ypf-sabado",
@@ -84,7 +84,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 20% en YPF los sábados, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "comafi-shell-domingo",
@@ -112,7 +112,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 20% en Shell los domingos, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "comafi-axion-lunes",
@@ -140,7 +140,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 20% en Axion los lunes, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "comafi-puma-viernes",
@@ -168,7 +168,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 20% en Puma los viernes, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "mastercard-ypf-lunes",
@@ -202,7 +202,7 @@
       "nota": "Diciembre confirmado (iProfesional 02/12): 10% los lunes desde la App YPF con cualquier Mastercard (crédito, débito o prepaga). Compra mínima $35.000, tope $6.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "ypf-app-nocturna",
@@ -227,7 +227,7 @@
       "nota": "Diciembre confirmado: 6% de 0 a 6 h desde la App YPF, sin tope; con autodespacho suma 3% más.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "nacion-viernes",
@@ -255,7 +255,7 @@
       "nota": "25% en Shell los viernes (20% general + 5% de Shell, tope aparte $3.000). El 20% general sigue en diciembre (Calcular Sueldo 01/12); el 5% extra de Shell no figura en las notas de diciembre: confirmalo en BNA+.",
       "fuente": "https://semananacion.com.ar/semananacion/shell",
       "fuente_nombre": "Semana Nación",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "nacion-gulf-viernes",
@@ -283,7 +283,7 @@
       "nota": "Diciembre confirmado: viernes 20%, tope $10.000 por mes por CUIT (se llega con $50.000 en los viernes del mes), en YPF, Shell, Axion, Puma, Gulf y Dapsa. Solo crédito con MODO BNA+, hasta el 31/01/2027. Comparte tope con la de Shell.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16782/combustible-descuentos-con-banco-nacion-en-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (01/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "mp-dia-miercoles",
@@ -310,7 +310,7 @@
       "nota": "Diciembre: 10% los miércoles con dinero en cuenta, sin tope, compra mínima $20.000 (Calcular Sueldo 03/12; dice «los miércoles indicados en las bases»: fijate en la app).",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "mp-carrefour",
@@ -338,7 +338,7 @@
       "nota": "Diciembre: 15% los jueves pagando con QR de Mercado Pago, sin tope (Calcular Sueldo 03/12). Los viernes 10% con dinero en cuenta, solo Carrefour Maxi.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "modo-changomas-lunes",
@@ -365,7 +365,7 @@
       "nota": "Diciembre: 20% los lunes, tope $25.000, compra mínima $75.000 (Semana Nación / MODO, Infozona 03/12). Confirmalo en la app de tu banco.",
       "fuente": "https://www.infozona.com.ar/compras-de-fin-de-ano-con-bna-y-modo-como-aprovechar-los-descuentos-de-hasta-el-100-en-diciembre-2026/",
       "fuente_nombre": "Infozona (03/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "modo-vea-viernes",
@@ -392,7 +392,7 @@
       "nota": "Diciembre: 20% los viernes con MODO, tope $25.000 por mes, compra mínima $100.000, solo con DÉBITO (Convi 04/12).",
       "fuente": "https://www.convi.ar/promos-bancarias/modo",
       "fuente_nombre": "Convi (04/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "modo-dia",
@@ -420,7 +420,7 @@
       "nota": "Diciembre confirmado: viernes y sábado 20%, tope $20.000 por mes y por banco, compra mínima $35.000, débito o crédito de bancos adheridos (Calcular Sueldo 03/12).",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "nacion-dia-finde",
@@ -449,7 +449,7 @@
       "nota": "Diciembre: 20% viernes y sábados en DIA (local y online), tope $20.000 por mes, compra mínima $35.000, hasta el 31/12. La nota es confusa con el sábado: confirmalo en BNA+.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (01/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "bbva-gastro-black",
@@ -474,7 +474,7 @@
       "nota": "Solo clientes Black+ Travel o Black+ All. Con la BBVA Visa común no aplica.",
       "fuente": "https://www.bbva.com/es/ar/economia-y-finanzas/bbva-ofrece-beneficios-en-indumentaria-gastronomia-electro-y-mas-para-el-dia-de-la-madre-2026/",
       "fuente_nombre": "BBVA",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "axion-appon-super",
@@ -499,7 +499,7 @@
       "nota": "Diciembre confirmado: 5% en nafta súper todos los días cargando 25 litros o más desde App ON. Lunes y viernes 10% en Quantium (tope $7.000 a $14.000 por mes según nivel).",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "puma-miercoles",
@@ -526,7 +526,7 @@
       "nota": "Diciembre confirmado: 10% los miércoles en Súper, Max Premium e Ion Diesel pagando con QR desde Puma Pris. Sin tope informado.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "shellbox-vpower-miercoles",
@@ -554,7 +554,7 @@
       "nota": "Diciembre confirmado: 10% los miércoles solo en V-Power desde Shell Box. Tope $4.000 a $5.000 por semana según la fuente.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "santander-ypf-jueves",
@@ -582,7 +582,7 @@
       "nota": "Diciembre confirmado (iProfesional y El Destape): 15% los jueves desde la App YPF con Visa Santander, adheridos a Sorpresa. Tope $20.000 por mes.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "ypf-app-infinia-miercoles",
@@ -610,7 +610,7 @@
       "nota": "10% los miércoles solo en nafta Infinia, pagando con el saldo cargado en la cuenta de la App YPF. Tope $5.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "galicia-axion-viernes",
@@ -638,7 +638,7 @@
       "nota": "15% los viernes en Axion con Visa (o Cabal) vía MODO, tope $4.500 por semana; con sueldo en Galicia 20%, tope $6.000 (iProfesional y El Destape). Confirmalo en la app Galicia.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "galicia-puma-lunes",
@@ -667,7 +667,7 @@
       "nota": "Lunes 10% en Puma vía MODO, tope $10.000 por mes; Éminent 15% tope $15.000; con sueldo en Galicia +10% (iProfesional 02/12, solo una fuente). Confirmalo en la app.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "santander-puma-martes",
@@ -696,7 +696,7 @@
       "nota": "15% los martes en Puma con crédito Santander, tope $10.000 (iProfesional, El Destape).",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "mp-gulf",
@@ -726,7 +726,7 @@
       "nota": "10% martes y jueves en Gulf con QR de Mercado Pago, compra mínima $40.000, tope $7.000 por mes (iProfesional y Elonce). Fijate si hay una Gulf adherida cerca.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "modo-laanonima-finde",
@@ -755,7 +755,7 @@
       "nota": "20% viernes y sábado en La Anónima (sucursal y online) con MODO, tope $15.000 por mes, compra mínima $50.000 (Convi 04/12, lista de la semana).",
       "fuente": "https://www.convi.ar/promos-bancarias/modo",
       "fuente_nombre": "Convi (04/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     },
     {
       "id": "nacion-ruta-gourmet",
@@ -782,7 +782,7 @@
       "nota": "Ruta Gourmet: 20% todos los días, hasta 3 veces por mes, tope $10.000 por compra (Infozona 03/12). Solo en las cadenas adheridas.",
       "fuente": "https://www.infozona.com.ar/compras-de-fin-de-ano-con-bna-y-modo-como-aprovechar-los-descuentos-de-hasta-el-100-en-diciembre-2026/",
       "fuente_nombre": "Infozona (03/12)",
-      "revisada": "2026-12-15"
+      "revisada": "2026-12-16"
     }
   ]
 }
