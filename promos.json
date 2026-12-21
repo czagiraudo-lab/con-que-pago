@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-21T06:15:00-03:00",
-  "nota": "28 promos: nafta 19, súper 7, comida 2, carnicería 0. Revisado el lunes 21/12: sin cambios confirmados. Hoy lunes: Comafi 20% en Axion, Galicia 10% en Puma, Mastercard 10% en YPF; en el súper MODO 20% en ChangoMás.",
+  "actualizado": "2026-12-21T14:00:00-03:00",
+  "nota": "29 promos: nafta 19, súper 8, comida 2, carnicería 0. Nuevo: Nación 20% en súper del interior con MODO BNA+ (hasta el 25/12). Hoy lunes: Comafi 20% en Axion, Galicia 10% en Puma, Mastercard 10% en YPF; MODO 20% en ChangoMás.",
   "promos": [
     {
       "id": "macro-ypf-selecta",
@@ -782,6 +782,33 @@
       "nota": "Ruta Gourmet: 20% todos los días, hasta 3 veces por mes, tope $10.000 por compra (Infozona 03/12). Solo en las cadenas adheridas.",
       "fuente": "https://www.infozona.com.ar/compras-de-fin-de-ano-con-bna-y-modo-como-aprovechar-los-descuentos-de-hasta-el-100-en-diciembre-2026/",
       "fuente_nombre": "Infozona (03/12)",
+      "revisada": "2026-12-21"
+    },
+    {
+      "id": "nacion-super-interior-modo",
+      "rubro": "super",
+      "comercio": "Supermercados del interior adheridos",
+      "donde": "Adheridos a MODO",
+      "banco": "nacion",
+      "banco_nombre": "Banco Nación",
+      "segmento": null,
+      "medios": [
+        "nacion_visa",
+        "nacion_master"
+      ],
+      "pago": "MODO BNA+ con tu tarjeta del Nación",
+      "dias": [],
+      "desde": "2026-12-01",
+      "hasta": "2026-12-25",
+      "pct": 20,
+      "tope": 15000,
+      "periodo": "mes",
+      "minimo": 0,
+      "tope_grupo": "nacion-super-interior",
+      "confianza": "medios",
+      "nota": "Según Calcular Sueldo; no confirmamos qué súper de Villa María adhiere ni si hay días fijos: mirá la app BNA+ antes.",
+      "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+      "fuente_nombre": "Calcular Sueldo",
       "revisada": "2026-12-21"
     }
   ]
