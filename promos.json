@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-22T07:50:15-03:00",
-  "nota": "40 promos: nafta 20, súper 14, comida 5, carnicería 1. Nuevo: ChangoMás los martes con Comafi 20% y Mercado Pago 15%, Bezza 20% en carnicerías y súper. Mañana miércoles: 30% en nafta con Macro Selecta. El viernes 25 es feriado: fijate qué abre.",
+  "actualizado": "2026-12-23T07:47:08-03:00",
+  "nota": "42 promos: nafta 19, súper 13, comida 9, carnicería 1. Hoy miércoles: 30% en YPF con Visa Macro Selecta. Nuevo: heladerías con Macro (10% a 30%), Galicia 20% y Bezza 20%. El 24 los súper suelen cerrar antes y el viernes 25 es feriado.",
   "promos": [
     {
       "id": "macro-ypf-selecta",
@@ -10,10 +10,9 @@
       "banco_nombre": "Macro Selecta",
       "segmento": "selecta",
       "medios": [
-        "macro_visa",
-        "macro_master"
+        "macro_visa"
       ],
-      "pago": "MODO desde la app Macro (o desde App YPF, Shell Box, App ON o Puma Pris), con la Visa o Master Selecta",
+      "pago": "MODO desde la app Macro (o desde la app de la estación), con la Visa de crédito Selecta",
       "dias": [
         3
       ],
@@ -25,10 +24,10 @@
       "minimo": 0,
       "tope_grupo": "macro-ypf",
       "confianza": "medios",
-      "nota": "Diciembre confirmado (iProfesional 02/12): 30% los miércoles con la Selecta vía MODO. Tope $20.000 por mes (en YPF hasta $90.000 para Selecta Nivel 4: fijate tu nivel en la app). Comparte tope con la común.",
+      "nota": "30% los miércoles en YPF con crédito Visa Macro: figura en la web de Macro (no aclara el tope). Tope $20.000 por mes según iProfesional; más alto según tu nivel Selecta (hasta $90.000 en Nivel 4): miralo en la app. En Shell, Axion y Puma lo dan solo las notas: lo más seguro es YPF. Comparte tope con la común.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "macro-ypf-general",
@@ -38,10 +37,9 @@
       "banco_nombre": "Macro",
       "segmento": null,
       "medios": [
-        "macro_visa",
-        "macro_master"
+        "macro_visa"
       ],
-      "pago": "MODO desde la app Macro (o desde la app de la estación), con Visa o Mastercard",
+      "pago": "MODO desde la app Macro (o desde la app de la estación), con la Visa de crédito",
       "dias": [
         3
       ],
@@ -53,10 +51,10 @@
       "minimo": 0,
       "tope_grupo": "macro-ypf",
       "confianza": "medios",
-      "nota": "Diciembre: 20% los miércoles con tarjeta de crédito Macro vía MODO (iProfesional 02/12). Tope $10.000 por mes en YPF según Sitio Andino; en Puma iProfesional dice $8.000. Comparte tope con la Selecta.",
+      "nota": "20% los miércoles con crédito Visa vía MODO; una nota lo limita a clientes Preferencial: confirmalo en la app. Tope $10.000 por mes en YPF (otras notas dicen $8.000). Comparte tope con la Selecta.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "comafi-ypf-sabado",
@@ -227,7 +225,7 @@
       "nota": "Diciembre confirmado: 6% de 0 a 6 h desde la App YPF, sin tope; con autodespacho suma 3% más.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "nacion-viernes",
@@ -283,7 +281,7 @@
       "nota": "Diciembre confirmado: viernes 20%, tope $10.000 por mes por CUIT (se llega con $50.000 en los viernes del mes), en YPF, Shell, Axion, Puma, Gulf y Dapsa. Solo crédito con MODO BNA+, hasta el 31/01/2027. Comparte tope con la de Shell.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16782/combustible-descuentos-con-banco-nacion-en-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (01/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "mp-dia-miercoles",
@@ -307,10 +305,10 @@
       "minimo": 20000,
       "tope_grupo": "mp-dia",
       "confianza": "medios",
-      "nota": "Diciembre: 10% los miércoles con dinero en cuenta, sin tope, compra mínima $20.000 (Calcular Sueldo 03/12; dice «los miércoles indicados en las bases»: fijate en la app).",
+      "nota": "10% con dinero en cuenta, sin tope, compra mínima $20.000. La nota dice «los miércoles indicados en las bases», sin dar las fechas: fijate en la app antes de pagar.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-21"
+      "revisada": "2026-12-23"
     },
     {
       "id": "mp-carrefour",
@@ -335,10 +333,10 @@
       "minimo": 20000,
       "tope_grupo": "mp-carrefour",
       "confianza": "medios",
-      "nota": "15% los jueves con QR de Mercado Pago, en sucursal, sin tope, compra mínima $20.000 (Convi, 22/12).",
+      "nota": "15% los jueves con QR de Mercado Pago, solo en sucursal, sin tope, compra mínima $20.000; no vale en todos los productos (Convi, 23/12). El 24/12 los súper suelen cerrar antes: andá temprano.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
       "fuente_nombre": "Convi (22/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "modo-changomas-lunes",
@@ -365,7 +363,7 @@
       "nota": "Diciembre: 20% los lunes, tope $25.000, compra mínima $75.000 (Semana Nación / MODO, Infozona 03/12). Confirmalo en la app de tu banco.",
       "fuente": "https://www.infozona.com.ar/compras-de-fin-de-ano-con-bna-y-modo-como-aprovechar-los-descuentos-de-hasta-el-100-en-diciembre-2026/",
       "fuente_nombre": "Infozona (03/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "modo-vea-viernes",
@@ -389,10 +387,10 @@
       "minimo": 100000,
       "tope_grupo": "modo-vea",
       "confianza": "medios",
-      "nota": "Diciembre: 20% los viernes con MODO, tope $25.000 por mes, compra mínima $100.000, solo con DÉBITO (Convi 04/12).",
+      "nota": "20% los viernes con MODO, tope $25.000 por mes, compra mínima $100.000, solo con DÉBITO (Convi 23/12). El viernes 25 es feriado: lo normal es que esté cerrado.",
       "fuente": "https://www.convi.ar/promos-bancarias/modo",
       "fuente_nombre": "Convi (04/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "modo-dia",
@@ -420,7 +418,7 @@
       "nota": "Diciembre confirmado: viernes y sábado 20%, tope $20.000 por mes y por banco, compra mínima $35.000, débito o crédito de bancos adheridos (Calcular Sueldo 03/12).",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "nacion-dia-finde",
@@ -449,7 +447,7 @@
       "nota": "Diciembre: 20% viernes y sábados en DIA (local y online), tope $20.000 por mes, compra mínima $35.000, hasta el 31/12. La nota es confusa con el sábado: confirmalo en BNA+.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (01/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "bbva-gastro-black",
@@ -499,7 +497,7 @@
       "nota": "Diciembre confirmado: 5% en nafta súper todos los días cargando 25 litros o más desde App ON. Lunes y viernes 10% en Quantium (tope $7.000 a $14.000 por mes según nivel).",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "puma-miercoles",
@@ -526,7 +524,7 @@
       "nota": "Diciembre confirmado: 10% los miércoles en Súper, Max Premium e Ion Diesel pagando con QR desde Puma Pris. Sin tope informado.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "shellbox-vpower-miercoles",
@@ -554,7 +552,7 @@
       "nota": "Diciembre confirmado: 10% los miércoles solo en V-Power desde Shell Box. Tope $4.000 a $5.000 por semana según la fuente.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "santander-ypf-jueves",
@@ -582,7 +580,7 @@
       "nota": "Diciembre confirmado (iProfesional y El Destape): 15% los jueves desde la App YPF con Visa Santander, adheridos a Sorpresa. Tope $20.000 por mes.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "ypf-app-infinia-miercoles",
@@ -610,7 +608,7 @@
       "nota": "10% los miércoles solo en nafta Infinia, pagando con el saldo cargado en la cuenta de la App YPF. Tope $5.000 por semana.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "galicia-axion-viernes",
@@ -636,35 +634,6 @@
       "tope_grupo": "galicia-axion",
       "confianza": "medios",
       "nota": "15% los viernes en Axion con Visa (o Cabal) vía MODO, tope $4.500 por semana; con sueldo en Galicia 20%, tope $6.000 (iProfesional y El Destape). Confirmalo en la app Galicia.",
-      "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
-      "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
-    },
-    {
-      "id": "galicia-puma-lunes",
-      "rubro": "nafta",
-      "comercio": "Puma",
-      "donde": null,
-      "banco": "galicia",
-      "banco_nombre": "Galicia",
-      "segmento": null,
-      "medios": [
-        "galicia_visa",
-        "galicia_master"
-      ],
-      "pago": "MODO desde la app Galicia",
-      "dias": [
-        1
-      ],
-      "desde": "2026-12-01",
-      "hasta": "2026-12-31",
-      "pct": 10,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "galicia-puma",
-      "confianza": "medios",
-      "nota": "Las notas no coinciden: iProfesional da los lunes (Éminent 15%, tope $15.000) y Calcular Sueldo dice que es solo el día 10 de cada mes con Mastercard. Confirmalo en la app Galicia antes de cargar.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
       "revisada": "2026-12-22"
@@ -726,35 +695,6 @@
       "nota": "10% martes y jueves en Gulf con QR de Mercado Pago, compra mínima $40.000, tope $7.000 por mes (iProfesional y Elonce). Fijate si hay una Gulf adherida cerca.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-22"
-    },
-    {
-      "id": "modo-laanonima-finde",
-      "rubro": "super",
-      "comercio": "La Anónima",
-      "donde": null,
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        5,
-        6
-      ],
-      "desde": "2026-12-01",
-      "hasta": "2026-12-31",
-      "pct": 20,
-      "tope": 15000,
-      "periodo": "mes",
-      "minimo": 50000,
-      "tope_grupo": "modo-laanonima",
-      "confianza": "medios",
-      "nota": "20% viernes y sábado en La Anónima (sucursal y online) con MODO, tope $15.000 por mes, compra mínima $50.000 (Convi 04/12, lista de la semana).",
-      "fuente": "https://www.convi.ar/promos-bancarias/modo",
-      "fuente_nombre": "Convi (04/12)",
       "revisada": "2026-12-22"
     },
     {
@@ -826,17 +766,17 @@
       "pago": "la app Bezza",
       "dias": [],
       "desde": "2026-12-22",
-      "hasta": "2026-12-31",
+      "hasta": "2027-03-31",
       "pct": 20,
       "tope": 3000,
       "periodo": "compra",
       "minimo": 0,
       "tope_grupo": "bezza-carnicerias",
-      "confianza": "medios",
-      "nota": "20% para todos los usuarios de Bezza: tope $3.000 por compra y $10.000 por mes. Anunciado el 21/12; no dicen desde cuándo ni hasta cuándo rige: confirmalo en la app Bezza.",
-      "fuente": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/",
-      "fuente_nombre": "Comercio y Justicia (21/12)",
-      "revisada": "2026-12-22"
+      "confianza": "oficial",
+      "nota": "Todos los días según Bancor (Córdoba Turismo dice lunes a viernes). Tope $3.000 por compra y $10.000 por mes: conviene en compras de $15.000.",
+      "fuente": "https://www.bancor.com.ar/institucional/prensa/bancor-se-suma-al-programa-verano-cordobes-con-descuentos-reintegros-y",
+      "fuente_nombre": "Bancor (22/12)",
+      "revisada": "2026-12-23"
     },
     {
       "id": "bezza-super",
@@ -854,17 +794,17 @@
         2
       ],
       "desde": "2026-12-22",
-      "hasta": "2026-12-31",
+      "hasta": "2027-03-31",
       "pct": 20,
       "tope": 3000,
       "periodo": "compra",
       "minimo": 0,
       "tope_grupo": "bezza-super",
-      "confianza": "medios",
-      "nota": "Lunes y martes. 20% para todos los usuarios de Bezza: tope $3.000 por compra y $10.000 por mes. Anunciado el 21/12; no dicen desde cuándo ni hasta cuándo rige: confirmalo en la app Bezza.",
-      "fuente": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/",
-      "fuente_nombre": "Comercio y Justicia (21/12)",
-      "revisada": "2026-12-22"
+      "confianza": "oficial",
+      "nota": "Lunes y martes. Tope $3.000 por compra y $10.000 por mes. Bancor no publica acá la lista de comercios: miralos en la app Bezza.",
+      "fuente": "https://www.bancor.com.ar/institucional/prensa/bancor-se-suma-al-programa-verano-cordobes-con-descuentos-reintegros-y",
+      "fuente_nombre": "Bancor (22/12)",
+      "revisada": "2026-12-23"
     },
     {
       "id": "cordobesa-gastronomia",
@@ -890,11 +830,11 @@
       "periodo": "mes",
       "minimo": 0,
       "tope_grupo": "cordobesa-gastronomia",
-      "confianza": "medios",
-      "nota": "Lunes a jueves, hasta el 31/03. Premier, Black y Signature: 25%, tope $50.000. Las notas no aclaran si el tope es por mes o por compra ni qué locales adhieren.",
-      "fuente": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/",
-      "fuente_nombre": "Comercio y Justicia (21/12)",
-      "revisada": "2026-12-22"
+      "confianza": "oficial",
+      "nota": "Lunes a jueves, hasta el 31/03. Premier, Black y Signature: 25%, tope $50.000. Bancor no aclara si el tope es por mes o por compra: lo tomamos por mes.",
+      "fuente": "https://www.bancor.com.ar/institucional/prensa/bancor-se-suma-al-programa-verano-cordobes-con-descuentos-reintegros-y",
+      "fuente_nombre": "Bancor (22/12)",
+      "revisada": "2026-12-23"
     },
     {
       "id": "comafi-changomas-martes",
@@ -922,7 +862,7 @@
       "nota": "Martes, en sucursal y online (MasOnline). Tope $12.000 por semana. La nota no informa compra mínima.",
       "fuente": "https://www.convi.ar/promos-bancarias/banco-comafi",
       "fuente_nombre": "Convi (22/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "mp-changomas-martes",
@@ -950,7 +890,7 @@
       "nota": "Martes, descuento en caja, sin tope, en sucursal y online. Fijate en la app si vale con dinero en cuenta y con crédito.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
       "fuente_nombre": "Convi (22/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "mp-carrefour-lunes",
@@ -975,10 +915,10 @@
       "minimo": 0,
       "tope_grupo": "mp-carrefour-lunes",
       "confianza": "medios",
-      "nota": "Lunes, descuento en caja, sin tope, solo en sucursal. Fijate en la app con qué medio vale.",
+      "nota": "Lunes, descuento en caja, sin tope, solo en sucursal; no vale en todos los productos. Fijate en la app con qué medio vale.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
       "fuente_nombre": "Convi (22/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "modo-changomas-domingo",
@@ -1005,7 +945,7 @@
       "nota": "Domingos, solo en sucursal, tope $20.000 por mes, compra mínima $30.000. Confirmá en MODO que tu banco adhiera.",
       "fuente": "https://www.convi.ar/promos-bancarias/modo",
       "fuente_nombre": "Convi (22/12)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
     },
     {
       "id": "naranjax-super-martes",
@@ -1112,10 +1052,123 @@
       "minimo": 0,
       "tope_grupo": "mp-puma-finde",
       "confianza": "medios",
-      "nota": "Sábados y domingos, tope $5.000 por usuario (tomado por mes). Lo da una sola nota: confirmalo en la app.",
+      "nota": "Las notas no coinciden: una da sábados y domingos y otra los viernes, siempre 10% con tope $5.000 (tomado por mes). Confirmalo en la app de Mercado Pago antes de cargar.",
       "fuente": "https://derechadiario.com.ar/economia/lanzan-descuentos-en-nafta-gasoil-30-reintegros-tope-100-000-en-diciembre-2026",
       "fuente_nombre": "Derecha Diario (diciembre)",
-      "revisada": "2026-12-22"
+      "revisada": "2026-12-23"
+    },
+    {
+      "id": "macro-heladerias-selecta",
+      "rubro": "comida",
+      "comercio": "Heladerías adheridas",
+      "banco": "macro",
+      "banco_nombre": "Macro Selecta",
+      "segmento": "selecta",
+      "medios": [
+        "macro_visa"
+      ],
+      "pago": "MODO, con la Visa Selecta",
+      "dias": [
+        3,
+        4,
+        5
+      ],
+      "desde": "2026-12-23",
+      "hasta": "2027-01-01",
+      "pct": 30,
+      "tope": 15000,
+      "periodo": "mes",
+      "minimo": 0,
+      "tope_grupo": "macro-heladerias",
+      "confianza": "medios",
+      "nota": "Miércoles, jueves y viernes, del 23/12 al 01/01. El tope es por toda la promo: $15.000 en Nivel 1, $30.000 en Nivel 2, $60.000 en Nivel 3 y $90.000 en Nivel 4.",
+      "fuente": "https://www.perfil.com/economia/navidad-2026-descuentos-de-hasta-el-40-y-18-cuotas-sin-interes-todas-las-promociones-banco-por-banco-aDDht4t3YRTv",
+      "fuente_nombre": "Perfil (21/12)",
+      "revisada": "2026-12-23"
+    },
+    {
+      "id": "macro-heladerias-general",
+      "rubro": "comida",
+      "comercio": "Heladerías adheridas",
+      "banco": "macro",
+      "banco_nombre": "Macro",
+      "segmento": null,
+      "medios": [
+        "macro_visa"
+      ],
+      "pago": "MODO, con la Visa de crédito Macro",
+      "dias": [
+        3,
+        4,
+        5
+      ],
+      "desde": "2026-12-23",
+      "hasta": "2027-01-01",
+      "pct": 10,
+      "tope": 5000,
+      "periodo": "mes",
+      "minimo": 0,
+      "tope_grupo": "macro-heladerias",
+      "confianza": "medios",
+      "nota": "Miércoles, jueves y viernes, del 23/12 al 01/01. Clientes Preferencial: 20%, tope $10.000. El tope es por toda la promo.",
+      "fuente": "https://www.perfil.com/economia/navidad-2026-descuentos-de-hasta-el-40-y-18-cuotas-sin-interes-todas-las-promociones-banco-por-banco-aDDht4t3YRTv",
+      "fuente_nombre": "Perfil (21/12)",
+      "revisada": "2026-12-23"
+    },
+    {
+      "id": "galicia-heladerias",
+      "rubro": "comida",
+      "comercio": "Havanna y heladerías adheridas",
+      "banco": "galicia",
+      "banco_nombre": "Galicia",
+      "segmento": null,
+      "medios": [
+        "galicia_visa",
+        "galicia_master"
+      ],
+      "pago": "el celular sin contacto (NFC), con la tarjeta de crédito Galicia",
+      "dias": [],
+      "desde": "2026-12-23",
+      "hasta": "2026-12-31",
+      "pct": 20,
+      "tope": 10000,
+      "periodo": "mes",
+      "minimo": 0,
+      "tope_grupo": "galicia-heladerias",
+      "confianza": "medios",
+      "nota": "Todos los días hasta el 31/12; en Havanna también con débito. Tope $10.000 por toda la promo. Éminent: 25%, tope $15.000.",
+      "fuente": "https://www.lanacion.com.ar/economia/navidad-2026-todas-las-promociones-y-descuentos-de-bancos-y-billeteras-virtuales-nid19122026/",
+      "fuente_nombre": "La Nación (19/12)",
+      "revisada": "2026-12-23"
+    },
+    {
+      "id": "bezza-heladerias",
+      "rubro": "comida",
+      "comercio": "Heladerías adheridas",
+      "banco": "bancor",
+      "banco_nombre": "Bezza (Bancor)",
+      "segmento": null,
+      "medios": [
+        "bezza"
+      ],
+      "pago": "la app Bezza",
+      "dias": [
+        5,
+        6,
+        0
+      ],
+      "desde": "2026-12-23",
+      "hasta": "2027-03-31",
+      "pct": 20,
+      "tope": 3000,
+      "periodo": "compra",
+      "minimo": 0,
+      "tope_grupo": "bezza-heladerias",
+      "confianza": "oficial",
+      "nota": "Viernes a domingo. Tope $3.000 por compra y $10.000 por mes. Córdoba Turismo suma también gastronomía: confirmalo en la app Bezza.",
+      "fuente": "https://www.bancor.com.ar/institucional/prensa/bancor-se-suma-al-programa-verano-cordobes-con-descuentos-reintegros-y",
+      "fuente_nombre": "Bancor (22/12)",
+      "revisada": "2026-12-23"
     }
   ]
 }
