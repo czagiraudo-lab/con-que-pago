@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T07:02:47-03:00",
+  "actualizado": "2026-12-28T07:46:20-03:00",
   "nota": "34 promos: nafta 16, súper 10, comida 7, carnicería 1. Hoy lunes 28: Axion 20% con Comafi y ChangoMás 20% con MODO. Muchas vencen el 31/12 y todavía no se publicaron las de enero.",
   "promos": [
     {
@@ -24,7 +24,7 @@
       "minimo": 0,
       "tope_grupo": "macro-ypf",
       "confianza": "medios",
-      "nota": "30% los miércoles en YPF con crédito Visa Macro: figura en la web de Macro (no aclara el tope). Tope $20.000 por mes según iProfesional; más alto según tu nivel Selecta (hasta $90.000 en Nivel 4): miralo en la app. En Shell, Axion y Puma lo dan solo las notas: lo más seguro es YPF. Comparte tope con la común.",
+      "nota": "30% los miércoles en YPF con crédito Visa Macro: figura en la web de Macro (no aclara el tope). Tope $20.000 por mes según iProfesional; más alto según tu nivel Selecta (hasta $90.000 en Nivel 4, que MODO publica hasta el 30/04/2027): miralo en la app. En Shell, Axion y Puma lo dan solo las notas: lo más seguro es YPF. Comparte tope con la común.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
       "revisada": "2026-12-28"
@@ -251,7 +251,7 @@
       "confianza": "medios",
       "nota": "15% los jueves con QR de Mercado Pago, solo en sucursal, sin tope, compra mínima $20.000; no vale en todos los productos (Convi, 28/12). El jueves 31 los súper suelen cerrar antes: andá temprano.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
-      "fuente_nombre": "Convi (24/12)",
+      "fuente_nombre": "Convi (28/12)",
       "revisada": "2026-12-28"
     },
     {
@@ -305,7 +305,7 @@
       "confianza": "medios",
       "nota": "20% los viernes con MODO, tope $25.000 por mes, compra mínima $100.000, solo con DÉBITO (Convi 28/12). El viernes 1/1 es feriado: lo normal es que esté cerrado.",
       "fuente": "https://www.convi.ar/promos-bancarias/modo",
-      "fuente_nombre": "Convi (24/12)",
+      "fuente_nombre": "Convi (28/12)",
       "revisada": "2026-12-28"
     },
     {
@@ -691,7 +691,7 @@
       "confianza": "medios",
       "nota": "Martes, en sucursal y online (MasOnline), con crédito Visa o Mastercard o débito Visa. Tope $12.000 por semana. La nota no informa compra mínima.",
       "fuente": "https://www.convi.ar/promos-bancarias/banco-comafi",
-      "fuente_nombre": "Convi (24/12)",
+      "fuente_nombre": "Convi (28/12)",
       "revisada": "2026-12-28"
     },
     {
@@ -747,7 +747,7 @@
       "confianza": "medios",
       "nota": "Lunes, descuento en caja, sin tope, solo en sucursal; no vale en todos los productos. Fijate en la app con qué medio vale.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
-      "fuente_nombre": "Convi (24/12)",
+      "fuente_nombre": "Convi (28/12)",
       "revisada": "2026-12-28"
     },
     {
@@ -774,8 +774,8 @@
       "confianza": "medios",
       "nota": "Martes. Plan Inicial 20%, tope $3.000 por semana; Turbo 25%, $9.500; Épico 30%, $12.000.",
       "fuente": "https://www.convi.ar/promos-bancarias/naranjax",
-      "fuente_nombre": "Convi (24/12)",
-      "revisada": "2026-12-24"
+      "fuente_nombre": "Convi (28/12)",
+      "revisada": "2026-12-28"
     },
     {
       "id": "macro-heladerias-selecta",
