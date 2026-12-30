@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-29T07:46:32-03:00",
-  "nota": "34 promos: nafta 16, súper 10, comida 7, carnicería 1. Hoy martes 29: ChangoMás 20% con Comafi. Mañana miércoles, Macro en YPF (último del mes). Muchas vencen el 31/12 y todavía no se publicaron las de enero.",
+  "actualizado": "2026-12-30T07:46:52-03:00",
+  "nota": "28 promos: nafta 13, súper 7, comida 7, carnicería 1. Hoy miércoles 30: Macro en YPF (último del mes) y Carrefour 10% con MODO (último día). Muchas vencen mañana y todavía no se publicaron las de enero.",
   "promos": [
     {
       "id": "macro-ypf-selecta",
@@ -24,10 +24,10 @@
       "minimo": 0,
       "tope_grupo": "macro-ypf",
       "confianza": "medios",
-      "nota": "El miércoles 30 es el último del mes: si no usaste el tope de diciembre, es el día. 30% los miércoles en YPF con crédito Visa Macro: figura en la web de Macro (no aclara el tope). Tope $20.000 por mes según iProfesional; más alto según tu nivel Selecta (hasta $90.000 en Nivel 4, que MODO publica hasta el 30/04/2027): miralo en la app. En Shell, Axion y Puma lo dan solo las notas: lo más seguro es YPF. Comparte tope con la común.",
+      "nota": "Hoy miércoles 30 es el último del mes: si no usaste el tope de diciembre, es el día. 30% los miércoles en YPF con crédito Visa Macro: sigue en la web de Macro (no aclara el tope). Tope $20.000 por mes según iProfesional; depende de tu nivel Selecta (Nivel 4: $90.000, vigente hasta el 31/03/2027 según MODO): miralo en la app. En Shell, Axion y Puma lo dan solo las notas: lo más seguro es YPF. Comparte tope con la común.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-29"
+      "revisada": "2026-12-30"
     },
     {
       "id": "macro-ypf-general",
@@ -51,72 +51,10 @@
       "minimo": 0,
       "tope_grupo": "macro-ypf",
       "confianza": "medios",
-      "nota": "El miércoles 30 es el último de diciembre; sigue hasta el 31/03/2027. 20% los miércoles con crédito Visa vía MODO; una nota lo limita a clientes Preferencial: confirmalo en la app. Tope $10.000 por mes en YPF (otras notas dicen $8.000). Comparte tope con la Selecta.",
+      "nota": "Hoy miércoles 30 es el último de diciembre; según las notas sigue hasta el 31/03/2027. 20% los miércoles con crédito Visa vía MODO; una nota lo limita a clientes Preferencial: confirmalo en la app. Tope $10.000 por mes en YPF (otras notas dicen $8.000). Comparte tope con la Selecta.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-29"
-    },
-    {
-      "id": "comafi-axion-lunes",
-      "rubro": "nafta",
-      "comercio": "Axion",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "MODO desde la app Comafi, con Visa o Mastercard",
-      "dias": [
-        1
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-31",
-      "pct": 20,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-axion",
-      "confianza": "medios",
-      "nota": "Diciembre confirmado (iProfesional 02/12): 20% en Axion los lunes, débito o crédito vía MODO. Tope $6.000 por semana; clientes Comafi Único $10.000 por semana.",
-      "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
-      "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-28"
-    },
-    {
-      "id": "mastercard-ypf-lunes",
-      "rubro": "nafta",
-      "comercio": "YPF",
-      "banco": "mastercard",
-      "banco_nombre": "Mastercard",
-      "segmento": null,
-      "medios": [
-        "macro_master",
-        "comafi_master",
-        "galicia_master",
-        "bancor_master",
-        "bbva_master",
-        "nacion_master",
-        "santander_master",
-        "arq_master"
-      ],
-      "pago": "la App YPF, con cualquier Mastercard",
-      "dias": [
-        1
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2026-12-31",
-      "pct": 10,
-      "tope": 6000,
-      "periodo": "semana",
-      "minimo": 35000,
-      "tope_grupo": "mastercard-ypf",
-      "confianza": "medios",
-      "nota": "Diciembre confirmado (iProfesional 02/12): 10% los lunes desde la App YPF con cualquier Mastercard (crédito, débito o prepaga). Compra mínima $35.000, tope $6.000 por semana.",
-      "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
-      "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-28"
+      "revisada": "2026-12-30"
     },
     {
       "id": "ypf-app-nocturna",
@@ -221,10 +159,10 @@
       "minimo": 20000,
       "tope_grupo": "mp-dia",
       "confianza": "medios",
-      "nota": "10% con dinero en cuenta, sin tope, compra mínima $20.000. La nota dice «los miércoles indicados en las bases», sin dar las fechas: fijate en la app antes de pagar.",
+      "nota": "10% con dinero en cuenta, sin tope, compra mínima $20.000. La nota dice «los miércoles indicados en las bases», sin dar las fechas: fijate en la app si hoy miércoles 30 vale antes de pagar.",
       "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
       "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-23"
+      "revisada": "2026-12-30"
     },
     {
       "id": "mp-carrefour",
@@ -249,10 +187,10 @@
       "minimo": 20000,
       "tope_grupo": "mp-carrefour",
       "confianza": "medios",
-      "nota": "15% los jueves con QR de Mercado Pago, solo en sucursal, sin tope, compra mínima $20.000; no vale en todos los productos (Convi, 29/12). El jueves 31 los súper suelen cerrar antes: andá temprano.",
+      "nota": "15% los jueves con QR de Mercado Pago, solo en sucursal, sin tope, compra mínima $20.000; no vale en todos los productos (Convi, 30/12). El jueves 31 los súper suelen cerrar antes: andá temprano.",
       "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
-      "fuente_nombre": "Convi (28/12)",
-      "revisada": "2026-12-29"
+      "fuente_nombre": "Convi (30/12)",
+      "revisada": "2026-12-30"
     },
     {
       "id": "modo-changomas-lunes",
@@ -269,44 +207,17 @@
         1
       ],
       "desde": "2026-11-01",
-      "hasta": "2027-03-31",
+      "hasta": "2027-01-31",
       "pct": 20,
       "tope": 25000,
       "periodo": "mes",
       "minimo": 75000,
       "tope_grupo": "modo-changomas",
-      "confianza": "medios",
-      "nota": "20% los lunes, en sucursal y online, tope $25.000 por mes, compra mínima $75.000 (Convi 28/12). MODO la publica vigente hasta el 31/03/2027. Confirmá en la app que tu banco adhiera.",
-      "fuente": "https://www.infozona.com.ar/compras-de-fin-de-ano-con-bna-y-modo-como-aprovechar-los-descuentos-de-hasta-el-100-en-diciembre-2026/",
-      "fuente_nombre": "Infozona (03/12)",
-      "revisada": "2026-12-29"
-    },
-    {
-      "id": "modo-vea-viernes",
-      "rubro": "super",
-      "comercio": "Vea",
-      "banco": "modo",
-      "banco_nombre": "MODO",
-      "segmento": null,
-      "medios": [
-        "modo"
-      ],
-      "pago": "MODO desde la app de tu banco (bancos adheridos)",
-      "dias": [
-        5
-      ],
-      "desde": "2026-11-01",
-      "hasta": "2027-03-28",
-      "pct": 20,
-      "tope": 25000,
-      "periodo": "mes",
-      "minimo": 100000,
-      "tope_grupo": "modo-vea",
-      "confianza": "medios",
-      "nota": "20% los viernes con MODO, tope $25.000 por mes, compra mínima $100.000, solo con DÉBITO (Convi 29/12). El viernes 1/1 es feriado: lo normal es que esté cerrado.",
-      "fuente": "https://www.convi.ar/promos-bancarias/modo",
-      "fuente_nombre": "Convi (28/12)",
-      "revisada": "2026-12-29"
+      "confianza": "oficial",
+      "nota": "20% los lunes, en sucursal y online, tope $25.000 por banco por mes, compra mínima $75.000. Crédito, débito o prepaga (no dinero en cuenta). Vigente hasta el 31/01/2027. Fijate en la app si tu banco está adherido.",
+      "fuente": "https://www.modo.com.ar/promos/changomas-noviembre26",
+      "fuente_nombre": "MODO",
+      "revisada": "2026-12-30"
     },
     {
       "id": "modo-dia",
@@ -324,17 +235,17 @@
         6
       ],
       "desde": "2026-11-01",
-      "hasta": "2027-03-28",
+      "hasta": "2027-01-31",
       "pct": 20,
       "tope": 20000,
       "periodo": "mes",
       "minimo": 35000,
       "tope_grupo": "modo-dia",
-      "confianza": "medios",
-      "nota": "Viernes y sábado 20%, tope $20.000 por mes y por banco, compra mínima $35.000, débito o crédito de bancos adheridos (Calcular Sueldo 03/12). MODO la publica vigente hasta el 28/03/2027. El viernes 1/1 es feriado: contá con el sábado 2.",
-      "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
-      "fuente_nombre": "Calcular Sueldo (03/12)",
-      "revisada": "2026-12-29"
+      "confianza": "oficial",
+      "nota": "Viernes y sábado 20%, tope $20.000 por banco por mes, compra mínima $35.000. Crédito, débito o prepaga (no dinero en cuenta). Vigente hasta el 31/01/2027. El viernes 1/1 es feriado: contá con el sábado 2.",
+      "fuente": "https://www.modo.com.ar/promos/superdia-noviembre26",
+      "fuente_nombre": "MODO",
+      "revisada": "2026-12-30"
     },
     {
       "id": "bbva-gastro-black",
@@ -498,35 +409,6 @@
       "revisada": "2026-12-24"
     },
     {
-      "id": "santander-puma-martes",
-      "rubro": "nafta",
-      "comercio": "Puma",
-      "donde": null,
-      "banco": "santander",
-      "banco_nombre": "Santander",
-      "segmento": null,
-      "medios": [
-        "santander_visa",
-        "santander_master"
-      ],
-      "pago": "la tarjeta de crédito Santander",
-      "dias": [
-        2
-      ],
-      "desde": "2026-12-01",
-      "hasta": "2026-12-31",
-      "pct": 15,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "tope_grupo": "santander-puma",
-      "confianza": "medios",
-      "nota": "15% los martes en Puma con crédito Santander, tope $10.000 (iProfesional, El Destape).",
-      "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
-      "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-28"
-    },
-    {
       "id": "mp-gulf",
       "rubro": "nafta",
       "comercio": "Gulf",
@@ -551,10 +433,10 @@
       "minimo": 40000,
       "tope_grupo": "mp-gulf",
       "confianza": "medios",
-      "nota": "Quedan el martes 29 y el jueves 31. 10% martes y jueves en Gulf con QR de Mercado Pago, compra mínima $40.000, tope $7.000 por mes (iProfesional y Elonce). Fijate si hay una Gulf adherida cerca y si el jueves 31 cierra antes.",
+      "nota": "Queda solo el jueves 31. 10% martes y jueves en Gulf con QR de Mercado Pago, compra mínima $40.000, tope $7.000 por mes (iProfesional y Elonce). Fijate si hay una Gulf adherida cerca y si el jueves 31 cierra antes.",
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-28"
+      "revisada": "2026-12-30"
     },
     {
       "id": "nacion-ruta-gourmet",
@@ -665,117 +547,6 @@
       "fuente": "https://www.bancor.com.ar/institucional/prensa/bancor-se-suma-al-programa-verano-cordobes-con-descuentos-reintegros-y",
       "fuente_nombre": "Bancor (22/12)",
       "revisada": "2026-12-28"
-    },
-    {
-      "id": "comafi-changomas-martes",
-      "rubro": "super",
-      "comercio": "ChangoMás",
-      "banco": "comafi",
-      "banco_nombre": "Comafi",
-      "segmento": null,
-      "medios": [
-        "comafi_visa",
-        "comafi_master"
-      ],
-      "pago": "Comafi Visa o Mastercard de crédito (o Visa débito)",
-      "dias": [
-        2
-      ],
-      "desde": "2026-12-22",
-      "hasta": "2026-12-31",
-      "pct": 20,
-      "tope": 12000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "comafi-changomas-martes",
-      "confianza": "medios",
-      "nota": "Último martes confirmado: 29/12. La de enero todavía no se publicó. Martes, en sucursal y online (MasOnline), con crédito Visa o Mastercard o débito Visa. Tope $12.000 por semana. La nota no informa compra mínima.",
-      "fuente": "https://www.convi.ar/promos-bancarias/banco-comafi",
-      "fuente_nombre": "Convi (28/12)",
-      "revisada": "2026-12-29"
-    },
-    {
-      "id": "mp-changomas-martes",
-      "rubro": "super",
-      "comercio": "ChangoMás",
-      "banco": "mp",
-      "banco_nombre": "Mercado Pago",
-      "segmento": null,
-      "medios": [
-        "mp_dinero",
-        "mp_credito"
-      ],
-      "pago": "QR de Mercado Pago",
-      "dias": [
-        2
-      ],
-      "desde": "2026-12-22",
-      "hasta": "2026-12-31",
-      "pct": 15,
-      "tope": null,
-      "periodo": "compra",
-      "minimo": 0,
-      "tope_grupo": "mp-changomas-martes",
-      "confianza": "medios",
-      "nota": "Último martes confirmado: 29/12. La de enero todavía no se publicó. Martes, descuento en caja, sin tope, en sucursal y online; no vale en todos los productos. Fijate en la app si vale con dinero en cuenta y con crédito.",
-      "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
-      "fuente_nombre": "Convi (24/12)",
-      "revisada": "2026-12-29"
-    },
-    {
-      "id": "mp-carrefour-lunes",
-      "rubro": "super",
-      "comercio": "Carrefour",
-      "banco": "mp",
-      "banco_nombre": "Mercado Pago",
-      "segmento": null,
-      "medios": [
-        "mp_dinero",
-        "mp_credito"
-      ],
-      "pago": "QR de Mercado Pago",
-      "dias": [
-        1
-      ],
-      "desde": "2026-12-22",
-      "hasta": "2026-12-31",
-      "pct": 10,
-      "tope": null,
-      "periodo": "compra",
-      "minimo": 0,
-      "tope_grupo": "mp-carrefour-lunes",
-      "confianza": "medios",
-      "nota": "Lunes, descuento en caja, sin tope, solo en sucursal; no vale en todos los productos. Fijate en la app con qué medio vale.",
-      "fuente": "https://www.convi.ar/promos-bancarias/mercado-pago",
-      "fuente_nombre": "Convi (28/12)",
-      "revisada": "2026-12-28"
-    },
-    {
-      "id": "naranjax-super-martes",
-      "rubro": "super",
-      "comercio": "ChangoMás y Vea",
-      "banco": "naranjax",
-      "banco_nombre": "Naranja X",
-      "segmento": null,
-      "medios": [
-        "naranjax"
-      ],
-      "pago": "Naranja X",
-      "dias": [
-        2
-      ],
-      "desde": "2026-12-22",
-      "hasta": "2026-12-31",
-      "pct": 20,
-      "tope": 3000,
-      "periodo": "semana",
-      "minimo": 0,
-      "tope_grupo": "naranjax-super-martes",
-      "confianza": "medios",
-      "nota": "Martes. Plan Inicial 20%, tope $3.000 por semana; Turbo 25%, $9.500; Épico 30%, $12.000.",
-      "fuente": "https://www.convi.ar/promos-bancarias/naranjax",
-      "fuente_nombre": "Convi (28/12)",
-      "revisada": "2026-12-29"
     },
     {
       "id": "macro-heladerias-selecta",
@@ -905,34 +676,6 @@
       "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
       "fuente_nombre": "iProfesional (02/12)",
       "revisada": "2026-12-28",
-      "id": "galicia-puma-lunes",
-      "comercio": "Puma",
-      "medios": [
-        "galicia_visa",
-        "galicia_master"
-      ],
-      "pago": "MODO desde la app Galicia",
-      "dias": [
-        1
-      ],
-      "tope_grupo": "galicia-puma",
-      "nota": "10% los lunes, tope $10.000 (la nota no dice si es por mes: lo tomamos así). Éminent: 15%, tope $15.000. Con sueldo en Galicia suma 10%, con $5.000 más de tope. No aclara qué tarjetas entran: confirmalo en la app."
-    },
-    {
-      "rubro": "nafta",
-      "banco": "galicia",
-      "banco_nombre": "Galicia",
-      "segmento": null,
-      "desde": "2026-12-01",
-      "hasta": "2026-12-31",
-      "pct": 10,
-      "tope": 10000,
-      "periodo": "mes",
-      "minimo": 0,
-      "confianza": "medios",
-      "fuente": "https://www.iprofesional.com/energia/470736-descuentos-en-nafta-todas-las-promos-en-estaciones-para-diciembre",
-      "fuente_nombre": "iProfesional (02/12)",
-      "revisada": "2026-12-28",
       "id": "galicia-ypf-mastercard",
       "comercio": "YPF",
       "medios": [
@@ -942,6 +685,90 @@
       "dias": [],
       "tope_grupo": "galicia-ypf",
       "nota": "10%, sin día fijo en la nota. Éminent: 15%. Con sueldo en Galicia suma 10%. La nota habla de topes acumulados de hasta $20.000 sin separar por cliente: ponemos $10.000 por prudencia. Mirá tu tope en la app."
+    },
+    {
+      "segmento": null,
+      "minimo": 20000,
+      "revisada": "2026-12-30",
+      "id": "modo-carrefour-miercoles",
+      "rubro": "super",
+      "comercio": "Carrefour",
+      "donde": "Hiper, Market y Express",
+      "banco": "modo",
+      "banco_nombre": "MODO",
+      "medios": [
+        "modo"
+      ],
+      "pago": "MODO desde la app de tu banco (bancos adheridos)",
+      "dias": [
+        3
+      ],
+      "desde": "2026-12-23",
+      "hasta": "2026-12-30",
+      "pct": 10,
+      "tope": 10000,
+      "periodo": "mes",
+      "tope_grupo": "modo-carrefour",
+      "confianza": "oficial",
+      "nota": "Hoy miércoles 30 es el último día. 10% en sucursal, tope $10.000 por banco por mes, compra mínima $20.000. Adheridos: Macro, Comafi, Galicia, Bancor, BBVA y Nación, entre otros. No vale con dinero en cuenta.",
+      "fuente": "https://www.modo.com.ar/promos/carrefour-dic26",
+      "fuente_nombre": "MODO"
+    },
+    {
+      "segmento": null,
+      "minimo": 0,
+      "revisada": "2026-12-30",
+      "id": "modo-wico-jueves",
+      "rubro": "nafta",
+      "comercio": "Wico",
+      "donde": "Estaciones Wico adheridas",
+      "banco": "modo",
+      "banco_nombre": "MODO",
+      "medios": [
+        "modo"
+      ],
+      "pago": "QR con MODO, desde la app de tu banco",
+      "dias": [
+        4
+      ],
+      "desde": "2026-11-19",
+      "hasta": "2027-03-11",
+      "pct": 15,
+      "tope": null,
+      "periodo": "compra",
+      "tope_grupo": "modo-wico",
+      "confianza": "oficial",
+      "nota": "Jueves 15% sin tope, con crédito, débito o dinero en cuenta. Adheridos: Macro, Comafi, Galicia, Bancor, BBVA y Nación, entre otros. No encontramos una Wico en Villa María (hay en Córdoba capital): sirve si viajás.",
+      "fuente": "https://www.modo.com.ar/promos/combustibles-wico-nov26",
+      "fuente_nombre": "MODO"
+    },
+    {
+      "segmento": null,
+      "minimo": 0,
+      "revisada": "2026-12-30",
+      "id": "naranjax-vea-jueves",
+      "rubro": "super",
+      "comercio": "Vea",
+      "donde": "Solo online",
+      "banco": "naranjax",
+      "banco_nombre": "Naranja X",
+      "medios": [
+        "naranjax"
+      ],
+      "pago": "Naranja X crédito, en la tienda online de Vea",
+      "dias": [
+        4
+      ],
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
+      "pct": 20,
+      "tope": 15000,
+      "periodo": "compra",
+      "tope_grupo": "naranjax-vea-jueves",
+      "confianza": "medios",
+      "nota": "Jueves, solo compras online, tope $15.000 por compra. La nota no da la vigencia: la dejamos hasta el 31/12.",
+      "fuente": "https://www.convi.ar/promos-bancarias/naranjax",
+      "fuente_nombre": "Convi (30/12)"
     }
   ]
 }
